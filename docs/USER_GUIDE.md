@@ -63,3 +63,81 @@ Use `/done` at the end of a productive session. It is the unified session-ending
 ## 10. Safety boundary
 
 Foundry is not a sandbox. The host controls tools, permissions, network access and execution. Inspect before editing, use minimal diffs, obtain approval for destructive actions and verify the result.
+
+## 11. Brainflow — Structured Brainstorming & Decision Preservation
+
+Brainflow is a first-class Agent Foundry capability for structured brainstorming, continuous decision preservation, and implementation handoff. It transforms exploratory discussion into structured, durable, actionable decisions.
+
+**Core Principle:** *Brainstorm freely. Preserve decisions rigorously. Implement deliberately.*
+
+### 11.1 Key Commands (New-Chat Only)
+
+| Command | Purpose |
+|---------|---------|
+| `brainflow` / `brainstorm` / `let's brainstorm [topic]` | Start new or resume existing brainstorming session |
+| `continue brainstorm` / `resume brainstorm` | Discover and resume saved sessions |
+| `show brainstorms` / `brainflow dashboard` | View all sessions, decisions, backlogs, implementation status |
+| `implement brainstorm` / `implement latest brainstorm` | Execute implementation from a closed session's prompt |
+| `implement session BF-XXXX` | Implement a specific eligible session |
+
+> **Critical:** All Brainflow entry commands **only activate in a genuinely new conversation**. They will not activate in an existing chat. This prevents context contamination.
+
+### 11.2 Brainstorming Workflow
+
+1. **New chat → `brainflow`** → New-chat verification → Session creation/selection
+2. **Topic framing** → One question at a time (problem, outcome, constraints, non-goals)
+3. **Active brainstorming** → Agent acts as intellectual sparring partner:
+   - Explores problem space, generates meaningful ideas
+   - **Challenges assumptions** (does not merely agree)
+   - Develops ideas collaboratively with trade-off analysis
+   - Preserves decisions continuously (BF-001, BF-002...)
+4. **Checkpoint anytime** → `pause` saves full resumption context
+5. **Close session** → `close` / `wrap up` triggers:
+   - Final decision review (confirm/correct each BF-XXX status)
+   - Final synthesis of accepted direction
+   - **Prompt generation** → `prompt.md` (implementation-ready brief)
+   - Session marked `CLOSED`
+6. **New chat → `continue brainflow`** → Resume with full context (handoff loaded)
+7. **New chat → `implement brainstorm`** → Resolves eligible CLOSED session, loads `prompt.md`, executes per your project's AGENTS.md
+
+### 11.3 Decision Statuses (Exact Semantics)
+
+| Status | Meaning | In Implementation Prompt? |
+|--------|---------|---------------------------|
+| ACCEPTED | Explicitly accepted | ✅ YES |
+| REJECTED | Explicitly rejected | ❌ NO (documented as exclusion) |
+| DEFERRED | Intentionally postponed | ❌ NO (preserved in backlog) |
+| OPEN | Under discussion | ❌ NO (blocks READY if material) |
+| PROVISIONAL | Accepted conditionally | ✅ YES (with conditions noted) |
+| SUPERSEDED | Replaced by later decision | ❌ NO (history retained) |
+
+### 11.4 Dashboard
+
+`show brainstorms` displays a chat-native Markdown dashboard with:
+- **Metrics:** Total sessions, decisions, implementation counts
+- **Active / Paused / Ready for Implementation / In Progress**
+- **Cross-session Open Discussions & Deferred Ideas**
+- **Recently Closed / Superseded / Archived**
+
+### 11.5 Session Persistence
+
+Sessions stored in `brainstorming/sessions/BF-YYYY-MM-DD_slug/`:
+- `00_README.md` — Overview, links, counts
+- `01_brainstorm.md` — Discussion record (reasoning, not transcript)
+- `02_decisions.md` — Authoritative decision ledger
+- `03_backlog.md` — Deferred, open, cross-session links
+- `04_handoff.md` — Resumption context for new chats
+- `05_session.yaml` — Machine metadata (dashboard source)
+- `prompt.md` — Implementation prompt (generated at closure)
+
+### 11.6 Host Limitations
+
+- **New-chat detection:** No host reliably exposes "new conversation" to the agent. Brainflow uses fail-closed verification with explicit user confirmation.
+- **Skill loading:** Verified on Kilo; unverified on OpenCode; host-dependent on others.
+- **File I/O:** Required for session persistence; host must support it.
+
+### 11.7 Further Reading
+
+- [Brainflow User Guide](../docs/brainflow-user-guide.md) — Complete usage guide
+- [Brainflow Skill](../skills/brainflow/SKILL.md) — Brainstorming method detail
+- [Brainflow Workflow](../workflows/brainflow.md) — Lifecycle, transitions, gates

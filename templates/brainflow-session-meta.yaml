@@ -1,0 +1,63 @@
+# Brainflow Session Metadata
+# Machine-readable session state for dashboard, discovery, and validation.
+# Schema version 1 — keep compatible; bump schema_version on breaking changes.
+
+schema_version: 1
+
+# Unique session identifier — format: BF-YYYY-MM-DD_slug
+session_id: "BF-YYYY-MM-DD_slug"
+
+# Human-readable title
+title: "Session Title"
+
+# URL-safe slug for directory naming
+slug: "session-slug"
+
+# ISO 8601 timestamps
+created_at: "YYYY-MM-DDTHH:MM:SSZ"
+updated_at: "YYYY-MM-DDTHH:MM:SSZ"
+
+# Session lifecycle status
+# PLANNED | ACTIVE | PAUSED | CLOSURE_PENDING | CLOSED | REOPENED | SUPERSEDED | ARCHIVED
+status: "PLANNED"
+
+# One-line topic description
+topic: "What are we brainstorming?"
+
+# Objective / desired outcome
+objective: "What outcome are we trying to achieve?"
+
+# Tags for filtering and discovery
+tags: []
+
+# Decision counts — kept in sync with 02_decisions.md
+decision_counts:
+  accepted: 0
+  rejected: 0
+  deferred: 0
+  open: 0
+  provisional: 0
+  superseded: 0
+
+# Implementation lifecycle (separate from brainstorming status)
+# NOT_STARTED | PLANNING | IN_PROGRESS | BLOCKED | COMPLETED | PARTIALLY_COMPLETED | CANCELLED
+implementation_status: "NOT_STARTED"
+
+# Implementation prompt version (0 = not generated)
+prompt_version: 0
+
+# Prompt readiness
+# NOT_READY | READY | NEEDS_OWNER_INPUT | SUPERSEDED
+prompt_readiness: "NOT_READY"
+
+# Related sessions (session_ids)
+related_sessions: []
+
+# Supersession chain
+supersedes: null
+superseded_by: null
+
+# Host/context metadata (optional)
+host_context:
+  created_in_host: "unknown"  # Kilo, OpenCode, Codex, etc.
+  created_in_project: "unknown"  # Project root path

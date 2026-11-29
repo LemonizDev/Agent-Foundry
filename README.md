@@ -918,6 +918,226 @@ Verified current state, recovery point, unresolved work and next action.
 </details>
 
 <details>
+<summary><strong>Brainflow — Structured Brainstorming & Decision Preservation</strong></summary>
+
+Brainflow transforms exploratory discussion into structured, durable, actionable decisions. It provides a repeatable workflow for brainstorming, continuous decision preservation, and implementation handoff — all chat-native and portable across coding-agent hosts.
+
+**Core Principle:** *Brainstorm freely. Preserve decisions rigorously. Implement deliberately.*
+
+<details>
+<summary><strong>Commands (4)</strong></summary>
+
+<details>
+<summary>Brainflow</summary>
+
+Entry point for new brainstorming sessions and resumption of existing sessions. New-chat-only guardrail enforced.
+
+<details>
+<summary>What it does</summary>
+
+Starts a new structured brainstorming session or resumes an existing one. Preserves decisions continuously, challenges assumptions, and produces implementation-ready prompts.
+
+</details>
+
+<details>
+<summary>When to use it</summary>
+
+Use this when you need to: start a new brainstorm, continue a previous session, or explore a topic with an intellectual sparring partner that preserves decisions.
+
+</details>
+
+<details>
+<summary>How to use it</summary>
+
+`brainflow` / `brainstorm` / `let's brainstorm [topic]` / `continue brainstorm` / `resume brainstorm`
+
+Native slash-command support depends on the host and version.
+
+</details>
+
+<details>
+<summary>Example usage</summary>
+
+`brainflow`<br>Start a new brainstorming session with topic framing.
+<br>
+`let's brainstorm a trading architecture`<br>Start with a specific topic; finds related sessions.
+<br>
+`continue brainstorm`<br>Discover and resume saved sessions in a new chat.
+
+</details>
+
+<details>
+<summary>Expected result</summary>
+
+New session created with templates, or existing session resumed with full context loaded via handoff.
+
+</details>
+
+<details>
+<summary>Full command contract</summary>
+
+[Open Brainflow command contract](commands/brainflow.md)
+
+</details>
+
+</details>
+
+<details>
+<summary>Brainflow Dashboard</summary>
+
+Chat-native dashboard displaying all Brainflow sessions, decisions, backlogs, and implementation states.
+
+<details>
+<summary>What it does</summary>
+
+Generates a formatted Markdown overview of all sessions from persistent metadata. Shows active, paused, ready-for-implementation, in-progress, cross-session backlogs, and historical sessions.
+
+</details>
+
+<details>
+<summary>When to use it</summary>
+
+Use this when you need to: see all brainstorming sessions, check decision counts, find sessions ready for implementation, or review deferred ideas across sessions.
+
+</details>
+
+<details>
+<summary>How to use it</summary>
+
+`show brainstorms` / `brainflow dashboard` / `show brainflow sessions`
+
+Native slash-command support depends on the host and version.
+
+</details>
+
+<details>
+<summary>Example usage</summary>
+
+`show brainstorms`<br>Display full dashboard with metrics and session tables.
+
+</details>
+
+<details>
+<summary>Expected result</summary>
+
+Complete dashboard as formatted Markdown in chat. No files written (read-only).
+
+</details>
+
+<details>
+<summary>Full command contract</summary>
+
+[Open Brainflow Dashboard command contract](commands/brainflow-dashboard.md)
+
+</details>
+
+</details>
+
+<details>
+<summary>Implement Brainstorm</summary>
+
+Resolves an eligible closed Brainflow session and executes its implementation handoff using the generated prompt.md.
+
+<details>
+<summary>What it does</summary>
+
+Loads the session's prompt.md, decisions, handoff, and supporting artefacts. Follows the prompt as the implementation contract. Tracks implementation status separately from brainstorming status.
+
+</details>
+
+<details>
+<summary>When to use it</summary>
+
+Use this when you need to: implement a closed brainstorming session, execute the approved design from a brainstorm, or continue implementation from a previous handoff.
+
+</details>
+
+<details>
+<summary>How to use it</summary>
+
+`implement brainstorm` / `implement latest brainstorm` / `implement session BF-XXXX`
+
+Native slash-command support depends on the host and version.
+
+</details>
+
+<details>
+<summary>Example usage</summary>
+
+`implement latest brainstorm`<br>Resolve and implement the most recent eligible closed session.
+<br>
+`implement brainstorm`<br>Select from eligible sessions with READY prompts.
+
+</details>
+
+<details>
+<summary>Expected result</summary>
+
+Implementation executed per prompt.md, with verification evidence, limitations, and updated implementation status.
+
+</details>
+
+<details>
+<summary>Full command contract</summary>
+
+[Open Implement Brainstorm command contract](commands/implement-brainstorm.md)
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Skill (1)</strong></summary>
+
+- **Structured Brainstorming & Decision Preservation** · Intellectual sparring partner behaviour, continuous decision preservation with stable IDs (BF-001...), closure with prompt generation, and cross-session awareness. [Skill](skills/brainflow/SKILL.md)
+
+</details>
+
+<details>
+<summary><strong>Workflow (1)</strong></summary>
+
+- **Brainflow Workflow** · Coordinates the complete lifecycle: session creation, brainstorming, checkpoints, closure, prompt generation, implementation handoff, with verified gates and transitions. [Workflow](workflows/brainflow.md)
+
+</details>
+
+<details>
+<summary><strong>Templates (7)</strong></summary>
+
+- **Brainflow Session README** · Session overview, metadata, decision summary, artefact links, implementation readiness. [Template](templates/brainflow-session-readme.md)
+- **Brainflow Brainstorm** · Discussion record preserving topic framing, ideas, arguments, architectural implications, conclusions. [Template](templates/brainflow-brainstorm.md)
+- **Brainflow Decisions** · Authoritative decision ledger with stable IDs, status definitions, provenance, cross-session links. [Template](templates/brainflow-decisions.md)
+- **Brainflow Backlog** · Deferred ideas, open discussions, unresolved questions, cross-session opportunities, explicit non-goals. [Template](templates/brainflow-backlog.md)
+- **Brainflow Handoff** · Resumption context for new chats with decision snapshot, open items, loading instructions. [Template](templates/brainflow-handoff.md)
+- **Brainflow Session Meta** · Machine-readable YAML metadata for dashboard, discovery, validation, lifecycle tracking. [Template](templates/brainflow-session-meta.yaml)
+- **Brainflow Prompt** · Implementation prompt generated at closure from accepted decisions, with scope protection for rejected/deferred ideas. [Template](templates/brainflow-prompt.md)
+
+</details>
+
+<details>
+<summary><strong>Documentation (1)</strong></summary>
+
+- **Brainflow User Guide** · Complete usage guide: starting sessions, brainstorming method, closure, resumption, dashboard, implementation, host limitations. [Reference](docs/brainflow-user-guide.md)
+
+</details>
+
+<details>
+<summary>Key Behaviours</summary>
+
+- **New-chat-only guardrail:** Entry commands only activate in genuinely new conversations (fail-closed with user confirmation)
+- **Intellectual sparring:** Agent challenges assumptions, presents counterarguments, does not merely agree
+- **Continuous decision preservation:** BF-001, BF-002... updated throughout, not just at end
+- **Explicit decision statuses:** ACCEPTED/REJECTED/DEFERRED/OPEN/PROVISIONAL/SUPERSEDED with exact semantics
+- **Implementation scope protection:** Rejected/deferred ideas explicitly excluded from prompt; blockers flagged
+- **Session resumption:** Full context recovery via handoff in new chats; no restart, no reopening accepted decisions
+- **Chat-native dashboard:** Formatted Markdown from persistent metadata; no web app, no fabricated data
+
+</details>
+
+</details>
+
+<details>
 <summary><strong>05 · Delegate and track work</strong></summary>
 
 Coordinate work across agents or people, preserve checkpoints and report progress from evidence.

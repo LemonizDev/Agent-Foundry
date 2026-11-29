@@ -672,3 +672,116 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+
+  # Brainflow — Structured Brainstorming & Decision Preservation
+  - id: brainflow-skill
+    description: "Structured brainstorming method with continuous decision preservation, intellectual sparring, and implementation prompt generation."
+    type: skill
+    path: skills/brainflow/SKILL.md
+    dependencies: [decision-making, conversational-interaction, response-presentation, session-learning]
+    version: 0.1.0
+    status: draft
+    portability: universal
+
+  - id: brainflow-workflow
+    description: "Coordinates the Brainflow lifecycle: session creation, brainstorming, checkpoints, closure, prompt generation, and implementation handoff."
+    type: workflow
+    path: workflows/brainflow.md
+    dependencies: [brainflow-skill, brainflow-session-meta, brainflow-decisions, brainflow-backlog, brainflow-handoff, brainflow-prompt]
+    version: 0.1.0
+    status: draft
+    portability: universal
+
+  - id: brainflow
+    description: "Entry point for new brainstorming sessions and resumption of existing sessions. New-chat-only guardrail enforced."
+    type: command
+    path: commands/brainflow.md
+    dependencies: [brainflow-skill, brainflow-workflow, response-presentation, conversational-interaction, brainflow-session-readme, brainflow-brainstorm, brainflow-decisions, brainflow-backlog, brainflow-handoff, brainflow-session-meta]
+    aliases: [brainflow, brainstorm, "continue brainstorm", "resume brainstorm", "start brainstorming"]
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-dashboard
+    description: "Chat-native dashboard displaying all Brainflow sessions, decisions, backlogs, and implementation states."
+    type: command
+    path: commands/brainflow-dashboard.md
+    dependencies: [brainflow-session-meta, response-presentation, conversational-interaction]
+    aliases: [brainflow-dashboard, "brainflow dashboard", "show brainstorms", "show brainflow sessions", "brainstorming dashboard"]
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: implement-brainstorm
+    description: "Resolves an eligible closed Brainflow session and executes its implementation handoff using the generated prompt.md."
+    type: command
+    path: commands/implement-brainstorm.md
+    dependencies: [brainflow-prompt, brainflow-session-meta, brainflow-decisions, brainflow-handoff, implementation-planning, atomic-implementation, testing-and-verification, response-presentation, conversational-interaction, implementation-plan]
+    aliases: [implement-brainstorm, "implement brainstorm", "implement latest brainstorm", "implement brainflow"]
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-session-readme
+    description: "Session overview template with metadata, decision summary, artefact links, and implementation readiness."
+    type: template
+    path: templates/brainflow-session-readme.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-brainstorm
+    description: "Main discussion record template preserving topic framing, ideas, arguments, architectural implications, and conclusions."
+    type: template
+    path: templates/brainflow-brainstorm.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-decisions
+    description: "Authoritative decision ledger template with stable IDs, status definitions, provenance, and cross-session links."
+    type: template
+    path: templates/brainflow-decisions.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-backlog
+    description: "Backlog template for deferred ideas, open discussions, unresolved questions, cross-session opportunities, and explicit non-goals."
+    type: template
+    path: templates/brainflow-backlog.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-handoff
+    description: "Resumption context template enabling session continuity in new chats with decision snapshot, open items, and loading instructions."
+    type: template
+    path: templates/brainflow-handoff.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-session-meta
+    description: "Machine-readable session metadata (YAML) for dashboard, discovery, validation, and lifecycle tracking."
+    type: template
+    path: templates/brainflow-session-meta.yaml
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-prompt
+    description: "Implementation prompt template generated at closure from accepted decisions, with scope protection for rejected/deferred ideas."
+    type: template
+    path: templates/brainflow-prompt.md
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+
+  - id: brainflow-user-guide
+    description: "User guide for Brainflow: starting sessions, brainstorming method, closure, resumption, dashboard, implementation, and host limitations."
+    type: documentation
+    path: docs/brainflow-user-guide.md
+    version: 0.1.0
+    status: draft
+    portability: universal
