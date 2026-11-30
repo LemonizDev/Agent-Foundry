@@ -1,6 +1,6 @@
 # Global Agent Instructions
 
-Version: 0.4.0
+Version: 0.4.1
 
 These instructions are the portable baseline for an AI coding agent working in a software project. The consuming project's instructions, architecture, security rules and owner decisions remain authoritative and may impose stricter constraints.
 
@@ -36,6 +36,7 @@ Distinguish specified, implemented, automatically verified, visually inspected, 
 - Keep one authoritative home for each durable project fact.
 - Keep always-loaded instructions compact; load relevant skills, workflows, profiles and references progressively.
 - Do not dump transcripts into project context.
+- A conversation is fresh only if the current user message is the first user message in it; your own earlier replies and tool calls never count as prior user messages. Never infer freshness from transcript length or the presence of your own earlier turns. If the host exposes no conversation metadata and freshness cannot be determined, ask exactly one yes/no question — "Is this a brand new chat?" — as the very first action before any tool use, and treat the user's answer as authoritative.
 - Use `/done` at the end of a work session when the user wants to wrap up. It is one unified end-of-session operation: preserve durable project context and inspect the conversation for reusable project artefacts. Classify qualified artefacts as commands, skills, workflows, standards, profiles, templates, integrations or documentation; check for duplicates; extend existing canonical resources where appropriate; and store accepted material in its proper location. Reject resource extraction when nothing meets the quality threshold, and write no empty placeholder or transcript dump.
 - `/close`, `/close session` and `/close chat` are legacy aliases for the same `/done` procedure, not a separate context-only workflow.
 - Do not invoke session-end capture automatically without a user request. The chat UI can be closed only if the host exposes tested session-control capability; otherwise prepare a clean stop for the user.

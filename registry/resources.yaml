@@ -5,7 +5,7 @@ resources:
     type: core
     path: core/GLOBAL_INSTRUCTIONS.md
     dependencies: [response-presentation, conversational-interaction]
-    version: 0.4.0
+    version: 0.4.1
     status: draft
     portability: universal
   - id: engineering-principles

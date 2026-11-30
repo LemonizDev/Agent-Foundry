@@ -132,7 +132,7 @@ Sessions stored in `brainstorming/sessions/BF-YYYY-MM-DD_slug/`:
 
 ### 11.6 Host Limitations
 
-- **New-chat detection:** No host reliably exposes "new conversation" to the agent. Brainflow uses fail-closed verification with explicit user confirmation.
+- **New-chat detection:** No host reliably exposes "new conversation" to the agent. Verification uses the fresh-conversation rule (fresh only if the current user message is the first user message; the agent's own turns never count; if undeterminable, ask exactly once "Is this a brand new chat?"), then fails closed without confirmation.
 - **Skill loading:** Verified on Kilo; unverified on OpenCode; host-dependent on others.
 - **File I/O:** Required for session persistence; host must support it.
 

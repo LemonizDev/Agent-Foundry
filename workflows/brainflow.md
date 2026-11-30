@@ -189,7 +189,10 @@ NEW CHAT
 User: "brainflow" / "continue brainstorm" / "resume session BF-XXXX"
    │
    ▼
-Verify new-chat boundary (guardrail)
+Step 0: verify new-chat boundary FIRST, before any tool use
+(fresh only if current user message is the first user message;
+own turns never count; if undeterminable ask exactly once
+"Is this a brand new chat?"; fail closed if unconfirmed)
    │
    ▼
 Discover sessions (read all 05_session.yaml)
@@ -227,7 +230,8 @@ NEW CHAT
 User: "implement brainflow" / "implement latest brainflow" / "implement session BF-XXXX"
    │
    ▼
-Verify new-chat boundary (guardrail)
+Step 0: verify new-chat boundary FIRST, before any tool use
+(fresh-conversation rule; ask once if undeterminable; fail closed)
    │
    ▼
 Discover ELIGIBLE sessions:
@@ -310,7 +314,7 @@ Rebuildable from session metadata. Updated at:
 
 | Condition | Workflow Response |
 |-----------|-------------------|
-| New-chat boundary cannot be verified | Refuse entry command activation; explain limitation |
+| New-chat boundary cannot be verified (step 0) | Fail closed: refuse activation before any tool use, respond normally, point the user to a new chat |
 | User tries to activate Brainflow in existing conversation | Refuse; explain new-chat-only requirement |
 | Session metadata inconsistent across files | Report inconsistency; ask user which file is authoritative |
 | Material OPEN decisions at closure | Do not generate READY prompt; return to ACTIVE or keep CLOSURE_PENDING |

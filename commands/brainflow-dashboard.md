@@ -42,14 +42,15 @@ Display a chat-native, formatted Markdown overview of all Brainflow sessions, th
 | Existing conversation: `show brainstorms` | **Do not activate** — respond normally |
 | Existing conversation: `brainflow dashboard` | **Do not activate** — respond normally |
 
-### Verification Protocol
+### Verification Protocol (Step 0 — resolve before any other action)
 
-Before proceeding, I must verify this is a fresh chat:
+On any dashboard trigger, resolve the new-chat boundary FIRST, before any searching, reading or other tool use:
 
-1. **Host check:** [Kilo/OpenCode/Other] — [verified/assumed/not supported]
-2. **User confirmation required:** "Is this a brand new chat/conversation (not a continuation of a previous one)?"
+1. **Fresh-conversation rule** (global agent instructions, "Context and session continuity"): this is a fresh chat only if the current user message is the first user message in the conversation. Your own earlier replies and tool calls never count; never infer freshness from transcript length.
+2. If the host exposes no conversation metadata and freshness is still undeterminable, ask exactly one question as your very first action: **"Is this a brand new chat?"** Treat the user's answer as authoritative.
+3. Only if freshness is confirmed, proceed. Otherwise do not activate: respond normally and point the user to opening a new chat.
 
-If you cannot confirm this is a new chat, I cannot activate the Brainflow dashboard. Open a new chat to view the dashboard.
+Fail closed: without confirmed freshness, do not activate the dashboard.
 
 ---
 

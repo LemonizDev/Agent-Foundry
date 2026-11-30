@@ -35,7 +35,7 @@ Enable a coding agent to act as an intellectual sparring partner during extended
 
 - Brainflow workflow loaded (coordinates stages, checkpoints, closure)
 - Session templates available (`brainflow-session-readme`, `brainflow-brainstorm`, `brainflow-decisions`, `brainflow-backlog`, `brainflow-handoff`, `brainflow-session-meta`, `brainflow-prompt`)
-- New-chat boundary verified (entry commands only activate in fresh conversations)
+- New-chat boundary verified as step 0, before any tool use (entry commands only activate in fresh conversations: current user message must be the first user message, own turns never count; if undeterminable, ask exactly once "Is this a brand new chat?"; fail closed if unconfirmed)
 
 ---
 
@@ -342,7 +342,7 @@ At closure, generate `prompt.md` from the **authoritative decision ledger** (`02
 
 When user invokes `brainflow` → "continue brainstorming" or "resume session X" in a **new chat**:
 
-1. **Verify new-chat boundary** (entry command guardrail)
+1. **Verify new-chat boundary first — step 0, before any searching, reading or other tool use.** Apply the fresh-conversation rule: fresh only if the current user message is the first user message; your own earlier turns never count; never infer freshness from transcript length. If undeterminable, ask exactly once "Is this a brand new chat?" and treat the answer as authoritative. Fail closed if unconfirmed.
 2. **Discover sessions** from `brainstorming/sessions/*/05_session.yaml`
 3. **Identify matches** — by ID, title, topic keywords, recency
 4. **Present candidates** if >1 plausible (numbered list with status, date, topic)

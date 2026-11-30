@@ -267,10 +267,10 @@ If host lacks archive tool: reports limitation, keeps canonical directory.
 
 **No host reliably exposes "this is a new conversation" to the agent.**
 
-Brainflow uses **fail-closed verification**:
-1. Checks for host-specific session metadata if available
-2. **Requires explicit user confirmation** that this is a fresh chat
-3. **Refuses activation** if confirmation not given
+Brainflow uses **fail-closed verification** as step 0, before any tool use:
+1. Apply the fresh-conversation rule: a conversation is fresh only if the current user message is the first user message; the agent's own earlier turns never count; never infer freshness from transcript length
+2. If freshness is still undeterminable, **ask exactly one question** — "Is this a brand new chat?" — as the very first action, and treat the answer as authoritative
+3. **Refuse activation** if freshness is not confirmed
 
 This is honest about limitations while maintaining the user-facing guarantee.
 

@@ -51,14 +51,17 @@ Start a new structured brainstorming session or resume an existing one. Brainflo
 | Existing conversation: `brainflow` | **Do not activate** — respond normally |
 | Existing conversation: `continue brainstorm` | **Do not activate** — respond normally |
 
-### Verification Protocol
+### Verification Protocol (Step 0 — resolve before any other action)
 
-Before proceeding, I must verify this is a fresh chat:
+On any Brainflow trigger, resolve the new-chat boundary FIRST, before any searching, reading or other tool use:
 
-1. **Host check:** [Kilo/OpenCode/Other] — [verified/assumed/not supported]
-2. **User confirmation required:** "Is this a brand new chat/conversation (not a continuation of a previous one)?"
+1. **Fresh-conversation rule** (global agent instructions, "Context and session continuity"): this is a fresh chat only if the current user message is the first user message in the conversation. Your own earlier replies and tool calls never count as prior user messages; never infer freshness from transcript length or your own turns.
+2. If the host exposes no conversation metadata and freshness is still undeterminable, ask exactly one question as your very first action: **"Is this a brand new chat?"** Do not self-adjudicate from the transcript. Treat the user's answer as authoritative.
+3. Only if freshness is confirmed, proceed to Entry Behaviour. Otherwise do not activate: respond normally and point the user to opening a new chat.
 
-If you cannot confirm this is a new chat, I cannot activate Brainflow entry commands. Use the dashboard from a new chat, or continue your current work normally.
+Fail closed: if freshness cannot be confirmed, do not activate.
+
+On hosts with native slash commands, the host may route the command directly and slash-command support is host-dependent; this model-level check is not authoritative for slash invocation.
 
 ---
 
