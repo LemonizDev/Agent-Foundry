@@ -27,7 +27,11 @@ Search the project, then the package registries for the capability. Writing a ut
 
 ### Record the decision
 
-State what was found and whether the outcome was adopt, extend or build. A search with no recorded decision is repeated by the next person.
+State what was found and whether the outcome was adopt, extend, compose or build. A search with no recorded decision is repeated by the next person.
+
+### Choose adopt, extend, compose or build
+
+Adopt when an existing tool matches and is maintained; extend it with a thin wrapper when it is a good foundation; compose two or three small packages when none alone suffices; build only when nothing suitable exists, informed by what was found. A build chosen before searching is a guess.
 
 ### Prefer the smallest addition
 

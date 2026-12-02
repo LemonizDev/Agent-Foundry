@@ -3845,7 +3845,7 @@ resources:
       path: skills/search-first/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor agent launch, command integration and registry shortcuts were removed; the workflow is stated as instructions."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor agent launch, command integration and registry shortcuts were removed; the workflow is stated as instructions, with the adopt/extend/compose/build decision matrix restored."
     evidence:
       status: rewritten-unverified
       used_in: []
