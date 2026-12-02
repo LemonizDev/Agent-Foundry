@@ -6,7 +6,7 @@ resources:
     path: core/GLOBAL_INSTRUCTIONS.md
     dependencies: [response-presentation, conversational-interaction]
     version: 0.4.1
-    status: draft
+    status: stable
     portability: universal
     origin: foundry
   - id: engineering-principles
@@ -1527,7 +1527,7 @@ resources:
     path: standards/architecture-decision-records.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -2154,7 +2154,7 @@ resources:
     path: standards/git-workflow.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3275,7 +3275,7 @@ resources:
     path: standards/agent-security-hardening.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3446,7 +3446,7 @@ resources:
     path: standards/context-and-decisions.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3560,7 +3560,7 @@ resources:
     path: standards/docs-governance.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3674,7 +3674,7 @@ resources:
     path: standards/living-docs-governance.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3826,7 +3826,7 @@ resources:
     path: standards/safety-guard.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3845,7 +3845,7 @@ resources:
     path: standards/search-first.md
     dependencies: [engineering-principles]
     version: 0.1.0
-    status: draft
+    status: stable
     portability: universal
     origin:
       repository: affaan-m/ECC
@@ -3940,7 +3940,7 @@ resources:
     path: standards/tdd-workflow.md
     dependencies: []
     version: 0.1.0
-    status: draft
+    status: stable
     portability: adaptable
     origin:
       repository: affaan-m/ECC

@@ -10,6 +10,7 @@
 - `NOTICE.md` third-party attribution for the adapted ECC material.
 
 ### Changed
+- Promoted 10 resources to `stable` per RW-7: `global-instructions` plus the 9 adapted standards with verified-in-use evidence (tdd-workflow, safety-guard, agent-security-hardening, context-and-decisions, docs-governance, living-docs-governance, architecture-decision-records, search-first, git-workflow), following the draft → stable criteria in DISTRIBUTION_AND_VERSIONING.md.
 - Every remaining inventory port adapted: 93 resources — 44 framework standard packs, 25 engineering-process skills and 24 general engineering standards — each with provenance, an evidence record and a drop log row.
 - Fifty-six rewrites authored from the inventory's rewrite bucket — 42 from ECC and 14 from NVIDIA — re-authored for Foundry's instruction-only model, with no runtime, hook, MCP server or subagent assumption carried over. Evidence state `rewritten-unverified` added.
 - Registry grows from 100 to 278 resources; adapted resources stay `draft` until their evidence is `verified-in-use`.
