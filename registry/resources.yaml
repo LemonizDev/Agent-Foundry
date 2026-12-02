@@ -1537,9 +1537,9 @@ resources:
       adaptation: port
       changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
     evidence:
-      status: ported-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Created docs/adr/ with README index, ADR-0001 (accepted) and template.md per the standard's directory structure.", "Recorded context, alternatives (reuse evidence only / intermediate reviewed / auto-promote) and consequences."]
   - id: backend-patterns
     description: "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes."
     type: standard
@@ -2164,9 +2164,9 @@ resources:
       adaptation: port
       changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
     evidence:
-      status: ported-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Work landed on feat/rw6-draft-stable-progression with clean, conventional commits; no direct commit to main.", "Feature branch kept unmerged until review, per the no-direct-to-main rule."]
   - id: github-ops
     description: "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the gh CLI."
     type: skill
@@ -3456,9 +3456,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor ADR tooling and scheduling conventions were removed; the record discipline is stated generically, with contradiction challenge and term splitting restored."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Pinned the meaning of draft/stable/deprecated in the new lifecycle section so the terms cannot drift.", "Recorded the transition criteria as a table rather than prose to keep them checkable."]
   - id: context-budget
     description: "Know what is consuming the context an agent has: the always-loaded instructions, the files it reads and the results it keeps. Use when an agent runs out of room or carries more overhead than it needs."
     type: standard
@@ -3570,9 +3570,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor skill routing and documentation tooling were removed; the role contract is stated generically."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Assigned each long-lived doc (README, USER_GUIDE, COMMAND_CATALOG, RESOURCE_MODEL, DISTRIBUTION_AND_VERSIONING) a role in the policy cross-references.", "Routed the maturity question to DISTRIBUTION_AND_VERSIONING.md as the owner of the answer."]
   - id: eval-harness
     description: "Define how a task will be judged before coding it, then grade it by code, rule or human review and report reliability across runs. Use when pass/fail criteria for an agent task must be stated."
     type: skill
@@ -3684,9 +3684,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor harness wiring and maintenance-phase tooling were removed; the governance rules are stated generically."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Wired the active roadmap (RW-6/RW-7) and RESOURCE_MODEL.md to the new policy via cross-references.", "Added docs/adr/README.md index so the decision is discoverable from the doc map."]
   - id: mcp-dependency-review
     description: "Review a project's tool and MCP configuration statically, before approval or CI, without executing anything it declares. Use when reviewing tool configuration that can pull mutable code."
     type: skill
@@ -3855,9 +3855,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor agent launch, command integration and registry shortcuts were removed; the workflow is stated as instructions, with the adopt/extend/compose/build decision matrix restored."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-6: resource status lifecycle policy in DISTRIBUTION_AND_VERSIONING.md (feat/rw6-draft-stable-progression)"]
+      observations: ["Checked existing Foundry conventions (RESOURCE_MODEL, validator invariant, EVIDENCE_STATES) before inventing the lifecycle.", "Reused the ADR format and index layout already specified by the architecture-decision-records standard."]
   - id: security-scan
     description: "Review an agent's configuration for injection and permission risks — instruction files, tool configuration, server declarations and credentials. Use when an agent's setup is being approved."
     type: skill
