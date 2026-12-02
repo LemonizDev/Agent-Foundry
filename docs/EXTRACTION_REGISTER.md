@@ -94,3 +94,18 @@ The 0.6.0 context-first line adds a durable campaign-state template, a campaign-
 Lively's single-active-plan discipline, requirement status taxonomy and visual acceptance gates are documented as reusable planning/QA practices. Its renderer probes, Lively metadata, shaders and hardware-specific thresholds remain project-specific.
 
 Contribution discovery is a newly authored Foundry capability rather than a source extraction: it provides an opt-in process for identifying reusable user-owned resources, ranking candidates, excluding sensitive material and obtaining separate approval before publication.
+
+## External sourcing — ECC language layer
+
+Sourcing from outside the original two projects began with `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`. It contributes what Foundry lacked: a language layer. Foundry had nine generic standards and nothing per-language.
+
+| Source | Ref | Licence | Adapted | Excluded |
+|---|---|---|---:|---:|
+| `affaan-m/ECC` | `4adeee6` | MIT | 122 ports + 42 rewrites | 164 skipped |
+| `NVIDIA/skills` | `593f333` (reviewed), `f34b53e` (inventoried) | Apache-2.0, CC-BY-4.0 | 0 ports + 14 rewrites | 508 |
+
+The inventory triaged 836 canonical skills: 122 port, 56 rewrite, 658 skip. All 178 useful resources are now adapted: 122 ports (29 language standard packs plus 93 framework standard packs, engineering-process skills and general engineering standards) and 56 rewrites (42 ECC, 14 NVIDIA). A rewrite was re-authored from its concept rather than copied, because the upstream artifact assumes machinery Foundry does not have.
+
+Adapted resources are listed one by one with their upstream paths in [NOTICE.md](../NOTICE.md), and the per-file drop log is in [SOURCING_ADAPTATIONS.md](SOURCING_ADAPTATIONS.md).
+
+The method and the drop log are in [SOURCING_ADAPTATIONS.md](SOURCING_ADAPTATIONS.md); the excluded skills are in [SOURCING_EXCLUSIONS.md](SOURCING_EXCLUSIONS.md); attribution is in [NOTICE.md](../NOTICE.md). All 178 are unverified: the 122 ports are `ported-unverified` and the 56 rewrites are `rewritten-unverified`. They have provenance but no record of use.

@@ -8,6 +8,7 @@ resources:
     version: 0.4.1
     status: draft
     portability: universal
+    origin: foundry
   - id: engineering-principles
     description: "Universal engineering baseline for understanding before changing, preserving project intent, incremental implementation and evidence-based completion."
     type: standard
@@ -15,6 +16,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: agent-communication
     description: "Defines clear owner communication, progress reporting, uncertainty labels and approval gates."
     type: standard
@@ -22,6 +24,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: context-management
     description: "Defines canonical project context, progressive disclosure and durable session learning without transcript dumps."
     type: standard
@@ -29,6 +32,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: security-boundaries
     description: "Sets least-privilege, secret-handling, untrusted-input and approval boundaries for AI-assisted engineering."
     type: standard
@@ -36,6 +40,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: decision-making
     description: "Provides an evidence-based procedure for comparing options, recording tradeoffs and escalating owner decisions."
     type: standard
@@ -43,6 +48,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: progress-reporting
     description: "Produces progress reports grounded in implementation, test and review evidence rather than estimates or chat memory."
     type: skill
@@ -51,6 +57,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: multi-agent-delegation
     description: "Defines accountable task decomposition, worker selection, assignment contracts, checkpoints, recovery and independent review."
     type: skill
@@ -58,6 +65,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: visual-regression
     description: "Compares rendered output across controlled states and identifies meaningful visual regressions."
     type: skill
@@ -65,6 +73,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: atomic-implementation
     description: "Guides small, bounded implementation steps with clear acceptance criteria and verification."
     type: skill
@@ -72,6 +81,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: project-state-management
     description: "Maintains canonical project context, current state, blockers and next actions without duplicating sources of truth."
     type: skill
@@ -79,6 +89,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: multi-agent-campaign
     description: "Coordinates a durable multi-agent campaign with persistent assignments, checkpoints, recovery, independent review and integrated verification."
     type: workflow
@@ -86,6 +97,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: progress-report
     description: "Invokes evidence-backed progress reporting for a project, milestone or workstream."
     type: command
@@ -94,6 +106,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: progress-report-template
     description: "Provides a consistent structure for evidence-based project progress reports."
     type: template
@@ -101,6 +114,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: delegation-assignment
     description: "Defines the objective, scope, owner, model rationale, outputs and acceptance criteria for delegated work."
     type: template
@@ -108,6 +122,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: recovery-handoff
     description: "Preserves verified checkpoints and context when a delegated worker or session is interrupted."
     type: template
@@ -115,6 +130,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: evidence-and-verification
     description: "Sets rules for evidence quality, verification claims and explicit unverified or blocked states."
     type: standard
@@ -122,6 +138,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: documentation-governance
     description: "Defines documentation ownership, source-of-truth hierarchy, lifecycle and navigation rules."
     type: standard
@@ -129,6 +146,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: lead-engineer
     description: "Defines the accountable lead/orchestrator role for architecture, task decomposition, delegation, integration and delivery."
     type: profile
@@ -136,6 +154,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: universal
+    origin: foundry
   - id: independent-reviewer
     description: "Defines a sceptical, findings-first reviewer role that challenges implementation and evidence."
     type: profile
@@ -143,6 +162,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: visual-quality-engineer
     description: "Reviews visual output, rendering behaviour, consistency and visual acceptance criteria."
     type: profile
@@ -150,6 +170,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: plan-reconciliation
     description: "Reconciles roadmap, implementation plans and actual repository evidence to identify the next safe task."
     type: skill
@@ -157,6 +178,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: implementation-explanation
     description: "Explains code changes, their runtime behaviour, tradeoffs and verification evidence."
     type: skill
@@ -164,6 +186,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: visual-probe-engineering
     description: "Designs repeatable visual probes, pinned states and diagnostics for graphics-heavy applications."
     type: skill
@@ -171,6 +194,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: privacy-safe-evidence
     description: "Collects and reports useful evidence while minimising secrets, personal data and sensitive project details."
     type: skill
@@ -178,6 +202,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: agent-execution-security
     description: "Assesses permissions, isolation, secrets exposure and risks from autonomous agent execution."
     type: skill
@@ -185,6 +210,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: teach-implementation
     description: "Explains a completed implementation in a structured, project-relevant way."
     type: command
@@ -193,6 +219,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: decision-register
     description: "Records architectural and product decisions, alternatives, rationale and consequences."
     type: template
@@ -200,6 +227,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: test-evidence-report
     description: "Records verification commands, environments, outcomes, coverage and unresolved checks."
     type: template
@@ -207,6 +235,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: blocker-register
     description: "Tracks blockers, ownership, impact, dependencies and resolution conditions."
     type: template
@@ -214,6 +243,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: graphics-engineer
     description: "Defines a specialist role for graphics pipelines, shaders, rendering quality and performance."
     type: profile
@@ -221,6 +251,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: creative-director
     description: "Translates visual direction into coherent design intent, constraints and acceptance criteria."
     type: profile
@@ -228,6 +259,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: performance-qa
     description: "Defines repeatable performance, stability and resource-usage verification."
     type: profile
@@ -235,6 +267,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: creative-lighting-director
     description: "Defines specialist direction for audio-reactive lighting, lasers and visual choreography."
     type: profile
@@ -243,6 +276,7 @@ resources:
     status: draft
     portability: domain-specific
 
+    origin: foundry
   - id: session-learning
     description: "Extracts durable, actionable project knowledge from a session and updates its proper context source."
     type: skill
@@ -250,6 +284,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: close-session
     description: "Deprecated compatibility aliases for the unified Done session-ending command."
     aliases: [close, "close session", "close chat"]
@@ -259,6 +294,7 @@ resources:
     version: 0.5.0
     status: deprecated
     portability: adaptable
+    origin: foundry
   - id: foundry-settings
     description: "Inspects and edits project-local Agent Foundry configuration conversationally, backed by the authoritative settings specification."
     aliases: [settings]
@@ -269,6 +305,7 @@ resources:
     version: 0.4.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: edit-model-roster
     description: "Edits the owner-defined model roster used by task-aware delegation."
     aliases: ["models edit", model-roster]
@@ -278,6 +315,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: session-close
     description: "Coordinates the review, consolidation and verification of durable session learnings."
     type: workflow
@@ -285,6 +323,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: existing-project-integration
     description: "Assesses an established repository and adds only relevant Foundry resources without replacing its architecture."
     type: workflow
@@ -293,6 +332,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: universal
+    origin: foundry
   - id: model-delegation-architecture
     description: "Defines task-aware model classification, roster constraints, scoring and independent-review gates."
     type: standard
@@ -300,6 +340,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: user-guide
     description: "Explains Agent Foundry setup, chat-native management, commands, resource types, presets, delegation and maintenance."
     type: documentation
@@ -307,6 +348,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: universal
+    origin: foundry
   - id: model-roster-template
     description: "Provides the project-owned model roster schema and capability fields."
     type: template
@@ -314,6 +356,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: foundry-settings-template
     description: "Provides project-level policies for delegation, model selection and session behaviour."
     type: template
@@ -322,6 +365,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: explain-model-selection
     description: "Explains task classification, eligibility filters and model-selection rationale."
     aliases: ["models explain"]
@@ -331,6 +375,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: test-model
     description: "Runs bounded, owner-approved capability checks on a configured model."
     aliases: ["models test"]
@@ -341,6 +386,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: context-architecture
     description: "Documents the context-first architecture: context-file hierarchy, progressive disclosure, conversational management and current limitations."
     type: documentation
@@ -349,6 +395,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: repository-audit
     description: "Maps repository structure, runtime flows, authoritative context, quality controls and evidence-backed gaps."
     type: skill
@@ -356,6 +403,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: implementation-planning
     description: "Turns desired outcomes into bounded tasks with dependencies, acceptance criteria and verification."
     type: skill
@@ -363,6 +411,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: debugging
     description: "Diagnoses failures through reproducible experiments and root-cause analysis."
     type: skill
@@ -370,6 +419,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: testing-and-verification
     description: "Selects risk-based tests and reports exactly what was and was not verified."
     type: skill
@@ -377,6 +427,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: code-review
     description: "Performs independent, findings-first review of code changes, risks and test quality."
     type: skill
@@ -384,6 +435,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: architecture-design
     description: "Designs maintainable system boundaries and decisions grounded in requirements and tradeoffs."
     type: skill
@@ -391,6 +443,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: session-recovery
     description: "Reconciles interrupted work against repository state and resumes from verified checkpoints."
     type: skill
@@ -398,6 +451,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: documentation-maintenance
     description: "Keeps project documentation accurate, navigable and free of competing sources of truth."
     type: skill
@@ -405,6 +459,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: audit
     description: "Runs a read-only, evidence-based repository audit."
     type: command
@@ -415,6 +470,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: implement
     description: "Executes an approved implementation plan with incremental verification."
     type: command
@@ -425,6 +481,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: debug
     description: "Investigates a reproducible failure and isolates its root cause."
     type: command
@@ -435,6 +492,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: review
     description: "Runs an independent, read-only engineering review."
     type: command
@@ -445,6 +503,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: verify
     description: "Checks acceptance criteria against explicit test and runtime evidence."
     type: command
@@ -455,6 +514,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: delegate
     description: "Creates a bounded task assignment and recommends a suitable model from the project roster."
     type: command
@@ -465,6 +525,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: next-task
     description: "Recommends the highest-value next engineering action from current evidence and dependencies."
     type: command
@@ -475,6 +536,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: project-health
     description: "Assesses project health across architecture, quality, security, operations and continuity."
     type: command
@@ -485,6 +547,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: resume
     description: "Recovers interrupted work from durable checkpoints and verified repository state."
     type: command
@@ -495,6 +558,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: foundry-management
     description: "Conversational management instructions: discovery, contribution, settings, installation, update, removal, diagnostics and the Foundry safety contract."
     type: management
@@ -504,6 +568,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: universal
+    origin: foundry
   - id: foundry-settings-spec
     description: "The single authoritative definition of supported Agent Foundry settings, their values, defaults, scope and safe modification guidance."
     type: settings
@@ -511,6 +576,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: foundry-response-templates
     description: "Defines concrete visual response contracts for Foundry overview, settings, resource discovery, installation/update/removal previews, diagnostics, contribution discovery and change summaries."
     type: management
@@ -519,6 +585,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: universal
+    origin: foundry
   - id: contribution-discovery
     description: "Scans accessible user-created instructions, skills, workflows, commands, settings and templates for safe, reusable contribution candidates."
     type: skill
@@ -526,6 +593,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: contribute
     description: "Invokes explicit, approval-gated discovery of reusable user-created agent resources for Agent Foundry."
     type: command
@@ -536,6 +604,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: campaign-state
     description: "Defines a durable campaign record for workstreams, assignment states, owner decisions, blockers and verification evidence."
     type: template
@@ -543,6 +612,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: campaign-status
     description: "Reconciles multi-agent campaign status against assignments, diffs, checkpoints and verification evidence."
     type: command
@@ -553,6 +623,7 @@ resources:
     version: 0.2.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: orchestration-portability
     description: "Maps portable orchestration contracts to host-specific capabilities and limitations across common coding agents."
     type: documentation
@@ -561,6 +632,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: readme-maker
     description: "Creates and maintains concise, navigable GitHub READMEs with nested feature trees, accessible visual hierarchy and validated resource links."
     type: skill
@@ -568,6 +640,7 @@ resources:
     version: 0.4.0
     status: draft
     portability: universal
+    origin: foundry
   - id: host-roster-onboarding
     description: "Discovers the user's active and additional coding-agent hosts, then plans safe multi-host project integration with per-host verification."
     type: skill
@@ -576,6 +649,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: feature-menu-architect
     description: "Inspects a project and plans a user-goal-led feature menu with classified resource types, Mermaid hierarchy diagrams and resource-level usage panels."
     type: skill
@@ -584,6 +658,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: done
     description: "Ends a productive session by classifying and saving worthwhile reusable project resources, and rejects the operation without writing when nothing qualifies."
     type: command
@@ -594,6 +669,7 @@ resources:
     version: 0.3.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: readme-template
     description: "Provides an adaptable project-first README structure with manual navigation, overview, architecture, installation, usage, documentation and contribution sections."
     type: template
@@ -602,6 +678,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: response-presentation
     description: "Defines reusable visual hierarchy, ASCII diagrams, progress indicators, resource descriptions and terminal-safe structured output."
     type: standard
@@ -609,6 +686,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: conversational-interaction
     description: "Defines sequential one-question-at-a-time owner input, answer tracking, defaults and explicit approval gates for multi-step work."
     type: standard
@@ -616,6 +694,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+    origin: foundry
   - id: repository-audit-report
     description: "Structures evidence-backed repository audits with coverage, architecture maps, prioritised findings and one next action."
     type: template
@@ -623,6 +702,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: installation-preview
     description: "Presents a project-specific Foundry installation plan, capability mapping, resource selection, file tree, conflicts and approval gate."
     type: template
@@ -630,6 +710,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: implementation-plan
     description: "Presents bounded implementation steps, acceptance criteria, dependencies, ownership, risks and verification."
     type: template
@@ -637,6 +718,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: verification-report
     description: "Reports criterion-by-criterion verification, exact test execution, evidence, blockers and untested areas."
     type: template
@@ -644,6 +726,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: diagnostic-report
     description: "Presents debugging, review and health findings with severity, evidence, impact, confidence and corrective action."
     type: template
@@ -651,6 +734,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: resource-inventory
     description: "Explains every discovered, installed or curated resource by name, type, purpose, contents, relevance, dependencies, destination and actual state."
     type: template
@@ -658,6 +742,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: session-handoff
     description: "Summarises verified progress, partial work, blockers, authoritative files and the next recovery action."
     type: template
@@ -665,6 +750,7 @@ resources:
     version: 0.1.0
     status: draft
     portability: adaptable
+    origin: foundry
   - id: decision-prompt
     description: "Structures one focused owner decision with context, recommendation, trade-offs and sequential follow-up."
     type: template
@@ -674,6 +760,7 @@ resources:
     portability: adaptable
 
   # Brainflow — Structured Brainstorming & Decision Preservation
+    origin: foundry
   - id: brainflow-skill
     description: "Structured brainstorming method with continuous decision preservation, intellectual sparring, and implementation prompt generation."
     type: skill
@@ -683,6 +770,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: brainflow-workflow
     description: "Coordinates the Brainflow lifecycle: session creation, brainstorming, checkpoints, closure, prompt generation, and implementation handoff."
     type: workflow
@@ -692,6 +780,7 @@ resources:
     status: draft
     portability: universal
 
+    origin: foundry
   - id: brainflow
     description: "Entry point for new brainstorming sessions and resumption of existing sessions. New-chat-only guardrail enforced."
     type: command
@@ -702,6 +791,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-dashboard
     description: "Chat-native dashboard displaying all Brainflow sessions, decisions, backlogs, and implementation states."
     type: command
@@ -712,6 +802,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: implement-brainstorm
     description: "Resolves an eligible closed Brainflow session and executes its implementation handoff using the generated prompt.md."
     type: command
@@ -722,6 +813,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-session-readme
     description: "Session overview template with metadata, decision summary, artefact links, and implementation readiness."
     type: template
@@ -730,6 +822,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-brainstorm
     description: "Main discussion record template preserving topic framing, ideas, arguments, architectural implications, and conclusions."
     type: template
@@ -738,6 +831,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-decisions
     description: "Authoritative decision ledger template with stable IDs, status definitions, provenance, and cross-session links."
     type: template
@@ -746,6 +840,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-backlog
     description: "Backlog template for deferred ideas, open discussions, unresolved questions, cross-session opportunities, and explicit non-goals."
     type: template
@@ -754,6 +849,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-handoff
     description: "Resumption context template enabling session continuity in new chats with decision snapshot, open items, and loading instructions."
     type: template
@@ -762,6 +858,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-session-meta
     description: "Machine-readable session metadata (YAML) for dashboard, discovery, validation, and lifecycle tracking."
     type: template
@@ -770,6 +867,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-prompt
     description: "Implementation prompt template generated at closure from accepted decisions, with scope protection for rejected/deferred ideas."
     type: template
@@ -778,6 +876,7 @@ resources:
     status: draft
     portability: adaptable
 
+    origin: foundry
   - id: brainflow-user-guide
     description: "User guide for Brainflow: starting sessions, brainstorming method, closure, resumption, dashboard, implementation, and host limitations."
     type: documentation
@@ -785,3 +884,3387 @@ resources:
     version: 0.1.0
     status: draft
     portability: universal
+
+    origin: foundry
+  - id: python-patterns
+    description: "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications."
+    type: standard
+    path: standards/python-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/python-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: python-testing
+    description: "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements."
+    type: standard
+    path: standards/python-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/python-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: typescript-patterns
+    description: "TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers strict compiler configuration, type design, narrowing, discriminated unions, generics, async and error handling, module boundaries, dependency hygiene, and type-level testing."
+    type: standard
+    path: standards/typescript-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/typescript-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: golang-patterns
+    description: "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications."
+    type: standard
+    path: standards/golang-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/golang-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: golang-testing
+    description: "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices."
+    type: standard
+    path: standards/golang-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/golang-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: rust-patterns
+    description: "Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications."
+    type: standard
+    path: standards/rust-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/rust-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: rust-testing
+    description: "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology."
+    type: standard
+    path: standards/rust-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/rust-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: java-coding-standards
+    description: "Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reactive patterns, and project layout. Automatically applies framework-specific conventions."
+    type: standard
+    path: standards/java-coding-standards.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/java-coding-standards/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kotlin-patterns
+    description: "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders."
+    type: standard
+    path: standards/kotlin-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kotlin-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kotlin-coroutines-flows
+    description: "Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing."
+    type: standard
+    path: standards/kotlin-coroutines-flows.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kotlin-coroutines-flows/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kotlin-testing
+    description: "Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices."
+    type: standard
+    path: standards/kotlin-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kotlin-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: swiftui-patterns
+    description: "SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices."
+    type: standard
+    path: standards/swiftui-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/swiftui-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: swift-concurrency-6-2
+    description: "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types."
+    type: standard
+    path: standards/swift-concurrency-6-2.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/swift-concurrency-6-2/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: swift-actor-persistence
+    description: "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design."
+    type: standard
+    path: standards/swift-actor-persistence.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/swift-actor-persistence/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: cpp-coding-standards
+    description: "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io)."
+    type: standard
+    path: standards/cpp-coding-standards.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/cpp-coding-standards/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: cpp-testing
+    description: "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers."
+    type: standard
+    path: standards/cpp-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/cpp-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: dotnet-patterns
+    description: "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications."
+    type: standard
+    path: standards/dotnet-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/dotnet-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: dart-flutter-patterns
+    description: "Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC, Riverpod, Provider), GoRouter navigation with auth guards, Dio networking, error handling, and testing."
+    type: standard
+    path: standards/dart-flutter-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/dart-flutter-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: perl-patterns
+    description: "Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications."
+    type: standard
+    path: standards/perl-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/perl-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: perl-testing
+    description: "Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology."
+    type: standard
+    path: standards/perl-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/perl-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: android-clean-architecture
+    description: "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns."
+    type: standard
+    path: standards/android-clean-architecture.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/android-clean-architecture/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: compose-multiplatform-patterns
+    description: "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI."
+    type: standard
+    path: standards/compose-multiplatform-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/compose-multiplatform-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: csharp-testing
+    description: "C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices."
+    type: standard
+    path: standards/csharp-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/csharp-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: flutter-dart-code-review
+    description: "Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX, Signals), Dart idioms, performance, accessibility, security, and clean architecture."
+    type: standard
+    path: standards/flutter-dart-code-review.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/flutter-dart-code-review/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: fsharp-testing
+    description: "F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices."
+    type: standard
+    path: standards/fsharp-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/fsharp-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kotlin-exposed-patterns
+    description: "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern."
+    type: standard
+    path: standards/kotlin-exposed-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kotlin-exposed-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kotlin-ktor-patterns
+    description: "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing."
+    type: standard
+    path: standards/kotlin-ktor-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kotlin-ktor-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: perl-security
+    description: "Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic security policies."
+    type: standard
+    path: standards/perl-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/perl-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: swift-protocol-di-testing
+    description: "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing."
+    type: standard
+    path: standards/swift-protocol-di-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/swift-protocol-di-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: accessibility
+    description: "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support."
+    type: standard
+    path: standards/accessibility.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/accessibility/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: angular-developer
+    description: "Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signals, linkedSignal, resource), forms, dependency injection, routing, SSR, accessibility (ARIA), animations, styling (component styles, Tailwind CSS), testing, or CLI tooling."
+    type: standard
+    path: standards/angular-developer.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/angular-developer/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: api-connector-builder
+    description: "Build a new API connector or provider by matching the target repo's existing integration pattern exactly."
+    type: skill
+    path: standards/api-connector-builder.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/api-connector-builder/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: api-design
+    description: "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs."
+    type: standard
+    path: standards/api-design.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/api-design/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: architecture-decision-records
+    description: "Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README."
+    type: standard
+    path: standards/architecture-decision-records.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/architecture-decision-records/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: backend-patterns
+    description: "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes."
+    type: standard
+    path: standards/backend-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/backend-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: benchmark
+    description: "Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in git-tracked .ecc/benchmarks JSON."
+    type: skill
+    path: standards/benchmark.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/benchmark/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: benchmark-methodology
+    description: "Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client tension) with 1-5 evidence-anchored rubrics and a tension 2x2 plot."
+    type: standard
+    path: standards/benchmark-methodology.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/benchmark-methodology/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: brownfield-retrospective
+    description: "Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct past decisions, produce a four-axis gap register (thinking, coding practice, missing features, technology selection), then execute fixes forward through the plan-TDD-review pipeline."
+    type: skill
+    path: standards/brownfield-retrospective.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/brownfield-retrospective/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: browser-qa
+    description: "Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks, form and auth-flow interaction tests, screenshot visual regression across three breakpoints, and axe-core accessibility audits ending in a SHIP / DO-NOT-SHIP verdict."
+    type: skill
+    path: standards/browser-qa.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/browser-qa/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: bun-runtime
+    description: "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support."
+    type: standard
+    path: standards/bun-runtime.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/bun-runtime/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: change-impact
+    description: "Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementation. Covers call paths, data and schema, API contracts, tests, documentation, ADRs, deployment, migration, and rollback. Use for cross-module or high-risk changes, database migrations, authentication, public interfaces, blast-radius questions, pre-change checks, and post-implementation alignment."
+    type: skill
+    path: standards/change-impact.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/change-impact/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: click-path-audit
+    description: "Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produce wrong final state, or leave the UI in an inconsistent state. Use when: systematic debugging found no bugs but users report broken buttons, or after any major refactor touching shared state stores."
+    type: skill
+    path: standards/click-path-audit.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/click-path-audit/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: clickhouse-io
+    description: "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads."
+    type: standard
+    path: standards/clickhouse-io.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/clickhouse-io/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: code-tour
+    description: "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs, PR tours, RCA tours, and structured \"explain how this works\" requests."
+    type: skill
+    path: standards/code-tour.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/code-tour/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: codebase-onboarding
+    description: "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md."
+    type: skill
+    path: standards/codebase-onboarding.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/codebase-onboarding/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: coding-standards
+    description: "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns."
+    type: standard
+    path: standards/coding-standards.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/coding-standards/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: content-hash-cache-pattern
+    description: "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation."
+    type: skill
+    path: standards/content-hash-cache-pattern.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/content-hash-cache-pattern/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: contract-first
+    description: "Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buffers, or JSON Schema), with generated consumer types and contract-verified integration."
+    type: standard
+    path: standards/contract-first.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/contract-first/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: conventional-commit-review
+    description: "Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. Use before committing, or when the user asks to write, fix, or review a commit message."
+    type: skill
+    path: standards/conventional-commit-review.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/conventional-commit-review/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: data-scraper-agent
+    description: "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions."
+    type: skill
+    path: standards/data-scraper-agent.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/data-scraper-agent/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: database-migrations
+    description: "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate."
+    type: standard
+    path: standards/database-migrations.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/database-migrations/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: deep-research
+    description: "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels."
+    type: skill
+    path: standards/deep-research.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/deep-research/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: deployment-patterns
+    description: "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications."
+    type: standard
+    path: standards/deployment-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/deployment-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: design-system
+    description: "Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json and CSS custom properties with DESIGN.md rationale and an interactive HTML preview, score the UI across 10 dimensions, and flag AI-slop patterns."
+    type: standard
+    path: standards/design-system.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/design-system/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: django-celery
+    description: "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing."
+    type: standard
+    path: standards/django-celery.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/django-celery/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: django-patterns
+    description: "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps."
+    type: standard
+    path: standards/django-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/django-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: django-security
+    description: "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations."
+    type: standard
+    path: standards/django-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/django-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: django-tdd
+    description: "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs."
+    type: standard
+    path: standards/django-tdd.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/django-tdd/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: django-verification
+    description: "Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security scans, settings and logging review, and diff review — producing a phased pass/fail report before release or PR."
+    type: standard
+    path: standards/django-verification.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/django-verification/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: documentation-lookup
+    description: "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma)."
+    type: skill
+    path: standards/documentation-lookup.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/documentation-lookup/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: e2e-testing
+    description: "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies."
+    type: workflow
+    path: standards/e2e-testing.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/e2e-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: error-handling
+    description: "Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, circuit breakers, and user-facing error messages."
+    type: standard
+    path: standards/error-handling.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/error-handling/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: fastapi-patterns
+    description: "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service layers, and testing with httpx and pytest."
+    type: standard
+    path: standards/fastapi-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/fastapi-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: frontend-a11y
+    description: "Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support."
+    type: standard
+    path: standards/frontend-a11y.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/frontend-a11y/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: frontend-patterns
+    description: "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices."
+    type: standard
+    path: standards/frontend-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/frontend-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: frontend-slides
+    description: "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files."
+    type: skill
+    path: standards/frontend-slides.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/frontend-slides/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: git-workflow
+    description: "Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before merging, merge vs rebase, conflict resolution, and collaborative development best practices for teams of all sizes."
+    type: standard
+    path: standards/git-workflow.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/git-workflow/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: github-ops
+    description: "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the gh CLI."
+    type: skill
+    path: standards/github-ops.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/github-ops/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: godot-patterns
+    description: "Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety."
+    type: standard
+    path: standards/godot-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/godot-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: godot-testing
+    description: "Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands."
+    type: standard
+    path: standards/godot-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/godot-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: hexagonal-architecture
+    description: "Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestration across TypeScript, Java, Kotlin, and Go services."
+    type: standard
+    path: standards/hexagonal-architecture.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/hexagonal-architecture/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: i18n-sync
+    description: "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation."
+    type: skill
+    path: standards/i18n-sync.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/i18n-sync/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: inherit-legacy-style
+    description: "Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a time, and writing an enforceable .ai-style-rules.md (Golden Files, naming rules, DONTs) plus an optional CLAUDE.md hook."
+    type: standard
+    path: standards/inherit-legacy-style.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/inherit-legacy-style/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: issue-review
+    description: "Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report against the current codebase, searches for duplicates and prior fixes, scores completeness, assigns severity, and writes a triage report plus a draft reply. Posting comments or labels is opt-in only."
+    type: skill
+    path: standards/issue-review.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/issue-review/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: jpa-patterns
+    description: "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot."
+    type: standard
+    path: standards/jpa-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/jpa-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: kubernetes-patterns
+    description: "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments."
+    type: standard
+    path: standards/kubernetes-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/kubernetes-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: laravel-patterns
+    description: "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps."
+    type: standard
+    path: standards/laravel-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/laravel-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: laravel-plugin-discovery
+    description: "Discover and evaluate Laravel packages via LaraPlugins.io MCP."
+    type: skill
+    path: standards/laravel-plugin-discovery.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/laravel-plugin-discovery/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: laravel-security
+    description: "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations."
+    type: standard
+    path: standards/laravel-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/laravel-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: laravel-tdd
+    description: "Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage."
+    type: standard
+    path: standards/laravel-tdd.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/laravel-tdd/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: laravel-verification
+    description: "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness."
+    type: standard
+    path: standards/laravel-verification.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/laravel-verification/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: latency-critical-systems
+    description: "Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches — by tracking p50/p95/p99 latency, freshness age, and queue depth, mapping hot paths, and running live readbacks."
+    type: standard
+    path: standards/latency-critical-systems.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/latency-critical-systems/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: liquid-glass-design
+    description: "iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit."
+    type: standard
+    path: standards/liquid-glass-design.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/liquid-glass-design/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: make-interfaces-feel-better
+    description: "Apply concrete design-engineering details that make interfaces feel polished."
+    type: standard
+    path: standards/make-interfaces-feel-better.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/make-interfaces-feel-better/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: mcp-server-patterns
+    description: "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API."
+    type: standard
+    path: standards/mcp-server-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/mcp-server-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: mle-workflow
+    description: "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback."
+    type: workflow
+    path: standards/mle-workflow.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/mle-workflow/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: motion-advanced
+    description: "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundations."
+    type: standard
+    path: standards/motion-advanced.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/motion-advanced/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: motion-foundations
+    description: "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer — all other motion skills depend on this."
+    type: standard
+    path: standards/motion-foundations.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/motion-foundations/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: motion-patterns
+    description: "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs."
+    type: standard
+    path: standards/motion-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/motion-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: mybatis-patterns
+    description: "MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, transactions, batching, pagination, and query performance."
+    type: standard
+    path: standards/mybatis-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/mybatis-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: mysql-patterns
+    description: "MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends."
+    type: standard
+    path: standards/mysql-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/mysql-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: nestjs-patterns
+    description: "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends."
+    type: standard
+    path: standards/nestjs-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/nestjs-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: nextjs-turbopack
+    description: "Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts to proxy.ts filename change."
+    type: standard
+    path: standards/nextjs-turbopack.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/nextjs-turbopack/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: nuxt4-patterns
+    description: "Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData."
+    type: standard
+    path: standards/nuxt4-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/nuxt4-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: postgres-patterns
+    description: "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices."
+    type: standard
+    path: standards/postgres-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/postgres-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: prisma-patterns
+    description: "Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not records, $transaction timeouts, migrate dev resetting the DB, @updatedAt skipped on bulk writes, and serverless connection exhaustion."
+    type: standard
+    path: standards/prisma-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/prisma-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: production-audit
+    description: "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and \"what breaks in prod?\" questions without sending repo data to an external audit service."
+    type: skill
+    path: standards/production-audit.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/production-audit/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: prompt-caching-strategy
+    description: "Optimize LLM prompt caching hit rate to reduce API costs and improve latency. Analyzes prompt structure, identifies cacheable vs non-cacheable content, and recommends restructuring to maximize cache reuse. TRIGGER when: user says \"prompt cache\", \"cache hit rate\", \"reduce LLM cost\", \"optimize token usage\", \"cheaper LLM calls\", or asks about prompt caching strategies for OpenAI/Anthropic/other providers. DO NOT TRIGGER when: user just wants to optimize a single prompt's quality (use prompt-optimizer instead), or asks about general caching infrastructure."
+    type: standard
+    path: standards/prompt-caching-strategy.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/prompt-caching-strategy/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: pytorch-patterns
+    description: "PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading."
+    type: standard
+    path: standards/pytorch-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/pytorch-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: quarkus-patterns
+    description: "Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panache, and async processing. Use for Java Quarkus backend work with event-driven architectures."
+    type: standard
+    path: standards/quarkus-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/quarkus-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: quarkus-security
+    description: "Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and custom validators, parameterized Panache queries, BCrypt password hashing, CORS and security headers, rate limiting, audit logging, Vault or environment-variable secrets, and dependency CVE scanning."
+    type: standard
+    path: standards/quarkus-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/quarkus-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: quarkus-tdd
+    description: "Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo."
+    type: standard
+    path: standards/quarkus-tdd.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/quarkus-tdd/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: quarkus-verification
+    description: "Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and container security scans, GraalVM native compilation, health checks, and config validation."
+    type: standard
+    path: standards/quarkus-verification.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/quarkus-verification/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: rails-patterns
+    description: "Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with service objects, form objects, query objects, idiomatic ActiveRecord, background jobs, ViewComponent, Hotwire, and the Rails 8 Solid stack."
+    type: standard
+    path: standards/rails-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/rails-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: rails-security
+    description: "Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output escaping, CSRF, file uploads, API security, credentials, untrusted boundaries, and dependency scanning."
+    type: standard
+    path: standards/rails-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/rails-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: react-native-patterns
+    description: "React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists, NativeWind/StyleSheet styling, native APIs, and secure storage."
+    type: standard
+    path: standards/react-native-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/react-native-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: react-patterns
+    description: "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management decision trees, and accessibility-first composition."
+    type: standard
+    path: standards/react-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/react-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: react-performance
+    description: "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills). Organizes 70+ rules across 8 priority categories — waterfalls, bundle size, server-side, client fetching, re-render, rendering, JS micro-perf, advanced."
+    type: standard
+    path: standards/react-performance.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/react-performance/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: react-testing
+    description: "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between component tests and Playwright/Cypress end-to-end runs."
+    type: standard
+    path: standards/react-testing.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/react-testing/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: redis-patterns
+    description: "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications."
+    type: standard
+    path: standards/redis-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/redis-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: regex-vs-llm-structured-text
+    description: "Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply, a confidence scorer flags low-confidence items, and an LLM validator fixes only the edge cases."
+    type: skill
+    path: standards/regex-vs-llm-structured-text.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/regex-vs-llm-structured-text/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: repo-scan
+    description: "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit."
+    type: skill
+    path: standards/repo-scan.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/repo-scan/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: security-review
+    description: "Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implementing payment and sensitive features."
+    type: skill
+    path: standards/security-review.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/security-review/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: springboot-patterns
+    description: "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work."
+    type: standard
+    path: standards/springboot-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/springboot-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: springboot-security
+    description: "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services."
+    type: standard
+    path: standards/springboot-security.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/springboot-security/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: springboot-tdd
+    description: "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo."
+    type: standard
+    path: standards/springboot-tdd.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/springboot-tdd/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: springboot-verification
+    description: "Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with JaCoCo coverage, OWASP dependency and secret scans, and diff review — producing a pass/fail readiness report."
+    type: standard
+    path: standards/springboot-verification.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/springboot-verification/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: terraform-patterns
+    description: "Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI."
+    type: standard
+    path: standards/terraform-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/terraform-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: vite-patterns
+    description: "Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pre-bundling, and build optimization. Activate when working with vite.config.ts, Vite plugins, or Vite-based projects."
+    type: standard
+    path: standards/vite-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/vite-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: vue-patterns
+    description: "Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nuxt SSR patterns. Activates for Vue, Nuxt, Vite, or Pinia projects."
+    type: standard
+    path: standards/vue-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/vue-patterns/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: web-perimeter-owasp-2025-audit
+    description: "Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply chain manifest exposure, git object dumping prevention (/.git/HEAD), cryptographic headers, and AI crawler boundary governance (llms.txt, robots.txt)."
+    type: standard
+    path: standards/web-perimeter-owasp-2025-audit.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/web-perimeter-owasp-2025-audit/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: windows-desktop-e2e
+    description: "E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation."
+    type: skill
+    path: standards/windows-desktop-e2e.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/windows-desktop-e2e/SKILL.md
+      licence: MIT
+      adaptation: port
+      changes: "Restructured into Purpose / Application / Rules; ECC front matter, activation section and host-machinery references removed (see docs/SOURCING_ADAPTATIONS.md)."
+    evidence:
+      status: ported-unverified
+      used_in: []
+      observations: []
+  - id: agent-architecture-audit
+    description: "Audit an agent feature layer by layer — instruction scope, context, tool use, memory and output — and report severity-ranked findings a person can act on. Use when an agent misbehaves and the failing layer is unknown."
+    type: skill
+    path: standards/agent-architecture-audit.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agent-architecture-audit/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the twelve-layer diagram, runtime hooks and renderer details were replaced by instruction-layer analysis without a runtime."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: agent-eval
+    description: "Compare agent setups on the same tasks with pass rate, cost, time and consistency, instead of preferring the one that felt better. Use when choosing between setups or checking whether a change helped."
+    type: skill
+    path: standards/agent-eval.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agent-eval/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor comparison tooling, judge wiring and installation steps were removed; the measurement method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: agent-introspection-debugging
+    description: "Diagnose an agent failure from a captured run — what it saw, decided and used — instead of retrying and hoping. Use when a run failed and the cause must be reproducible."
+    type: skill
+    path: standards/agent-introspection-debugging.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agent-introspection-debugging/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor self-debug report format and integration steps were replaced by a host-neutral diagnosis record."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: agent-security-hardening
+    description: "Harden an agent that reads untrusted content and can act on the world: separate trust levels, require approval for consequential actions and bound what a compromise can reach. Use when reviewing an agent that processes outside input."
+    type: standard
+    path: standards/agent-security-hardening.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agent-security-hardening/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor runtime, tool-gateway and memory-service assumptions were removed; the boundaries are stated as instructions."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: agent-self-evaluation
+    description: "Rate a finished piece of work on stated axes with evidence for each score, so a quality claim can be inspected. Use before handing over non-trivial work."
+    type: skill
+    path: standards/agent-self-evaluation.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agent-self-evaluation/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor code examples and supporting files were removed; the scorecard is stated for any deliverable."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: agentic-engineering
+    description: "Plan and run engineering work that agents carry out end to end: decompose, define the check first, route by capability and cost, and review the result as a reviewer would. Use when an agent will do the work."
+    type: standard
+    path: standards/agentic-engineering.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/agentic-engineering/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor evaluation harness, model routing tables and tool integration were removed; the discipline is stated for any host."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: ai-first-engineering
+    description: "Set the process, review gates and ownership rules for a codebase where agents write much of the implementation. Use when most code arrives from agents and the old review process no longer holds."
+    type: standard
+    path: standards/ai-first-engineering.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/ai-first-engineering/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor team process, hiring signals and tooling were removed; the operating model is stated for any team."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: ai-regression-testing
+    description: "Add regression coverage where agents write code, including the blind spots a model shares with itself. Use when the same model writes and reviews, or when a bug keeps returning."
+    type: skill
+    path: standards/ai-regression-testing.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/ai-regression-testing/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor sandbox and API workflow were removed; the coverage strategy is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: benchmark-optimization-loop
+    description: "Optimise something measurable in a loop: baseline, one variant, comparison, promote or discard, with every trial recorded. Use when a claim of improvement needs evidence."
+    type: skill
+    path: standards/benchmark-optimization-loop.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/benchmark-optimization-loop/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor tool requirements and scripted loop were removed; the loop is stated as a method with no tooling."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: blueprint
+    description: "Turn a one-line objective into ordered, self-contained steps for work that spans several sessions or pull requests, with dependencies, parallel steps and a review gate. Use for large plans, not single changes."
+    type: skill
+    path: standards/blueprint.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/blueprint/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor installation steps, agent orchestration and source links were removed; the planning method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: canary-watch
+    description: "Verify a released change from the outside: endpoints, streams, assets and console errors, before declaring it live. Use after a deploy, a merge or a dependency upgrade."
+    type: skill
+    path: standards/canary-watch.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/canary-watch/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor monitoring integration and scripts were removed; the verification method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: codehealth-mcp
+    description: "Review structural health before and after a change: the complexity a file carries, the drift a change adds and the delta after the fix. Use when a codebase is getting harder to change."
+    type: skill
+    path: standards/codehealth-mcp.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/codehealth-mcp/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor service, MCP wiring and command examples were replaced by a review method that works without a service."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: context-and-decisions
+    description: "Keep the project's domain language and its decisions written down where the work happens, so a later reader can tell what a word means and why a choice was made. Use when terms drift or decisions are re-litigated."
+    type: standard
+    path: standards/context-and-decisions.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/context-and-decisions/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor ADR tooling and scheduling conventions were removed; the record discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: context-budget
+    description: "Know what is consuming the context an agent has: the always-loaded instructions, the files it reads and the results it keeps. Use when an agent runs out of room or carries more overhead than it needs."
+    type: standard
+    path: standards/context-budget.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/context-budget/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor meter integration and audit commands were removed; the budget rules are stated as instructions only."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: cost-aware-llm-pipeline
+    description: "Route work to the cheapest capable model, track spend against a budget and cache what is stable. Use when model spend needs to come down without lowering the result."
+    type: standard
+    path: standards/cost-aware-llm-pipeline.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/cost-aware-llm-pipeline/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor pricing table and API wiring were removed; the routing rules are stated without a provider."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: dashboard-builder
+    description: "Build a dashboard that answers the questions an operator actually asks, with the signals, thresholds and next action on one screen. Use when a dashboard is being created or is ignored."
+    type: skill
+    path: standards/dashboard-builder.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/dashboard-builder/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor platform configuration and example panels were removed; the design rules are stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: delivery-gate
+    description: "Block a declaration of completion until stated quality checks pass and the lessons from the work are recorded. Use when work is repeatedly declared finished before it is."
+    type: skill
+    path: standards/delivery-gate.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/delivery-gate/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor stop-hook implementation, learning-library paths and configuration were removed; the gate is stated as an instruction-only discipline."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: docker-patterns
+    description: "Use containers for local development and for reproducible installer testing without confusing the development image with the shipped artefact. Use when writing a container definition or testing an install path."
+    type: standard
+    path: standards/docker-patterns.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/docker-patterns/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor CLI installer harness details and macOS/Windows script specifics were removed; the patterns are stated without product tooling."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: docs-governance
+    description: "Keep long-lived documentation from rotting by assigning each document a role — purpose, map, status or history — and routing requests to the one that owns the answer. Use when docs drift from the work."
+    type: standard
+    path: standards/docs-governance.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/docs-governance/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor skill routing and documentation tooling were removed; the role contract is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: eval-harness
+    description: "Define how a task will be judged before coding it, then grade it by code, rule or human review and report reliability across runs. Use when pass/fail criteria for an agent task must be stated."
+    type: skill
+    path: standards/eval-harness.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/eval-harness/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor installation, storage and integration patterns were removed; the eval discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: frontend-design-direction
+    description: "Set a deliberate design direction for production interface work — hierarchy, density, type and motion — before building screens. Use when a UI is technically correct but visually undecided."
+    type: standard
+    path: standards/frontend-design-direction.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/frontend-design-direction/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor design system and research workflow references were removed; the direction is stated as reviewable rules."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: hookify-rules
+    description: "Write the guardrails a project wants — blocked commands, protected files, forbidden debug code — as instructions the agent applies, and record where a host could enforce them automatically. Use when a rule must hold every time."
+    type: documentation
+    path: standards/hookify-rules.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/hookify-rules/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor hook rule format, event types and runtime behaviour were removed; the guardrails are stated as instructions with an explicit host-capability note."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: intent-driven-development
+    description: "Turn an ambiguous or high-impact request into scoped, verifiable acceptance criteria before implementation. Use when the request is unclear or the change is risky."
+    type: standard
+    path: standards/intent-driven-development.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/intent-driven-development/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor command invocation, revision log and templates were removed; the discipline is stated as instruction-only steps."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: iterative-retrieval
+    description: "Refine what is retrieved until it is enough: ask, read, judge the gap, refine the request. Use when the first retrieval does not contain what is needed."
+    type: skill
+    path: standards/iterative-retrieval.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/iterative-retrieval/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor subagent wiring was removed; the retrieval loop is stated for any delegated or direct work."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: living-docs-governance
+    description: "Keep a long-lived project's documentation from rotting by assigning each document a role and wiring the active work to those canonical sources. Use when docs drift or removed material keeps reappearing."
+    type: standard
+    path: standards/living-docs-governance.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/living-docs-governance/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor harness wiring and maintenance-phase tooling were removed; the governance rules are stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: mcp-dependency-review
+    description: "Review a project's tool and MCP configuration statically, before approval or CI, without executing anything it declares. Use when reviewing tool configuration that can pull mutable code."
+    type: skill
+    path: standards/mcp-dependency-review.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/mcp-dependency-review/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor tool names and configuration formats were generalised; no product names remain."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: ml-adoption-playbook
+    description: "Add a machine-learning capability to a codebase that has none: frame the problem, check the data, decouple the integration and ship a baseline. Use when a model is being introduced."
+    type: standard
+    path: standards/ml-adoption-playbook.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/ml-adoption-playbook/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor MLOps tooling and phase-specific scripts were removed; the adoption method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: opensource-pipeline
+    description: "Take a private project to public release: fork, strip secrets and history, and package it so the published repository contains no private material. Use before making a repository public."
+    type: skill
+    path: standards/opensource-pipeline.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/opensource-pipeline/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor agent chain and command triggers were removed; the release protocol is stated as steps a person or agent can follow."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: prompt-optimizer
+    description: "Diagnose a vague request before acting: name the intent, the missing context and the resources that would help, then propose the improved request. Advisory only — it never executes the task."
+    type: skill
+    path: standards/prompt-optimizer.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/prompt-optimizer/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor command and skill matching, language triggers and output format were removed; the diagnosis is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: recsys-pipeline-architect
+    description: "Design a pipeline that picks the top items for a user and context in explicit stages — candidate source, enrichment, filter, scoring, selection, side effects — and make the trade-offs visible. Use for feeds, ranking or triage."
+    type: skill
+    path: standards/recsys-pipeline-architect.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/recsys-pipeline-architect/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor algorithm references and source code links were removed; the design method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: recursive-decision-ledger
+    description: "Run repeated attempts at a decision and keep an append-only ledger of trials, marks and promotion gates, so repetition never auto-approves a consequential action. Use for search or exploration with a visible evidence trail."
+    type: skill
+    path: standards/recursive-decision-ledger.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/recursive-decision-ledger/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor trading context and orchestration machinery were removed; the ledger discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: rules-distill
+    description: "Find a principle that keeps recurring across many resources and move it into one rule document, instead of repeating it everywhere. Use when the same guidance appears in several places."
+    type: skill
+    path: standards/rules-distill.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/rules-distill/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor scanning script and output format were removed; the method is stated as a review procedure."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: safety-guard
+    description: "Prevent destructive operations by stating them in advance — irreversible commands, writes outside the workspace, migrations and deploys — with the mode and the approval each requires. Use on production systems, migrations or unattended runs."
+    type: standard
+    path: standards/safety-guard.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/safety-guard/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor mode implementation and integration wiring were removed; the guard is stated as instructions with an explicit enforcement note."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: search-first
+    description: "Search for an existing tool or library before writing a new one, then adopt, extend or build with the decision recorded. Use when starting a feature or adding a dependency."
+    type: standard
+    path: standards/search-first.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/search-first/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor agent launch, command integration and registry shortcuts were removed; the workflow is stated as instructions."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: security-scan
+    description: "Review an agent's configuration for injection and permission risks — instruction files, tool configuration, server declarations and credentials. Use when an agent's setup is being approved."
+    type: skill
+    path: standards/security-scan.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/security-scan/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor scanner, configuration paths and command usage were replaced by a configuration-neutral review method."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: skill-host-compat
+    description: "Check a skill before it is shared: which host capabilities it assumes, what its front matter declares and whether it works where the host does not provide them. Use when a skill is moved between projects."
+    type: documentation
+    path: standards/skill-host-compat.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/skill-host-compat/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor host names and linting rules were generalised to host-capability declarations."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: skill-scout
+    description: "Search local, shared and public sources for an existing skill before writing a new one, then adopt, fork or author with the decision recorded. Use when someone asks for a new skill."
+    type: skill
+    path: standards/skill-scout.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/skill-scout/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor marketplace script and host commands were removed; the search discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: skill-stocktake
+    description: "Audit a library of skills for quality and drift: quick scan for recent changes, full pass for everything, with recorded findings. Use when a collection has grown and nobody has reviewed it."
+    type: skill
+    path: standards/skill-stocktake.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/skill-stocktake/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor subagent batch evaluation and file templates were removed; the audit is stated as an instruction-only procedure."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: tdd-workflow
+    description: "Write a failing test first, watch it fail, implement the smallest change to green, then refactor with coverage. Use when adding behaviour or fixing a defect."
+    type: workflow
+    path: standards/tdd-workflow.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/tdd-workflow/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor command, hook and orchestration wiring was removed; the workflow is stated as steps any agent can follow."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: token-budget-advisor
+    description: "Let the owner choose how deep an answer is — short, standard or thorough — and answer at that depth without losing the conclusion. Use when output length is the problem."
+    type: standard
+    path: standards/token-budget-advisor.md
+    dependencies: [engineering-principles]
+    version: 0.1.0
+    status: draft
+    portability: universal
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/token-budget-advisor/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor command, hook and budget estimates were removed; the depth control is stated as instruction-only behaviour."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: verification-loop
+    description: "Verify finished work in order — build, type check, lint, tests, security grep, diff review — and report a pass or fail with evidence. Use after a feature, before a review or before declaring completion."
+    type: skill
+    path: standards/verification-loop.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/verification-loop/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor continuous-mode hooks and integration wiring were removed; the loop is stated as instructions."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: workspace-surface-audit
+    description: "Audit what an agent's workspace actually offers — repositories, tools, configuration and installed resources — and recommend what to use for a stated goal. Use when someone asks how to set up or what is available."
+    type: skill
+    path: standards/workspace-surface-audit.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: affaan-m/ECC
+      commit: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
+      path: skills/workspace-surface-audit/SKILL.md
+      licence: MIT
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor host detection, plugin wiring and skill references were removed; the audit is stated without product dependencies."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: g-assist-mcp-skill
+    description: "Define what an assistant may do with each tool it can reach — the request shape, its inputs, and the conditions under which it must refuse. Written so a person can check the contract without running anything."
+    type: skill
+    path: standards/g-assist-mcp-skill.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/g-assist-mcp-skill/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor assistant's setup, examples and troubleshooting were replaced by a host-agnostic access contract; connector names, installation steps and product prerequisites were dropped."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: mcore-create-issue
+    description: "Turn a failing continuous-integration run into a reviewable issue that names the job, the failing step, the first useful error and the evidence attached. Use when a pipeline is red and the failure needs an owner instead of a retry."
+    type: skill
+    path: standards/mcore-create-issue.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/mcore-create-issue/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor repository's issue templates and CI product specifics were removed; the method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: mcore-linting-and-formatting
+    description: "Run formatting and linting as one ordered gate before review, and know which tool owns which concern. Use when a change must pass a style and static-analysis check without arguments about preference."
+    type: skill
+    path: standards/mcore-linting-and-formatting.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/mcore-linting-and-formatting/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor project's script names, tool versions and CI group setup were replaced by tool-agnostic gate rules."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: mcore-split-pr
+    description: "Split one large change into reviewable pull requests, each with a single concern, without losing the original intent. Use when a change touches too many reviewer areas to be reviewed honestly."
+    type: skill
+    path: standards/mcore-split-pr.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/mcore-split-pr/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor repository's reviewer-group rules were generalised to any review process."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: mcore-testing
+    description: "Structure tests around golden values and explicit fixtures so a large codebase can be tested in batches and compared against known-good output. Use when adding tests to code whose correct output is numeric, generated or expensive to recompute."
+    type: skill
+    path: standards/mcore-testing.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/mcore-testing/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor framework's test layout, recipe format and marker names were replaced by framework-agnostic test layers."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: nemo-rl-auto-research
+    description: "Run directed experiments in a loop — hypothesise, run, record, decide — with an append-only ledger so a conclusion can be traced to the run that produced it. Use for exploratory work where each result shapes the next experiment."
+    type: skill
+    path: standards/nemo-rl-auto-research.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/nemo-rl-auto-research/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor reinforcement-learning product, recipe names, environment wiring and tooling references were removed; the experiment loop is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: nemo-rl-session-memory
+    description: "Keep a working session recoverable across interruptions by writing a small, durable record of goal, subtask, decisions and blockers under the project's session directory. Use when work spans a disconnect, a restart or a handoff."
+    type: skill
+    path: standards/nemo-rl-session-memory.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/nemo-rl-session-memory/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor framework's directory conventions and file templates were generalised to any project session directory."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: nemotron-policy-generator
+    description: "Turn rough intent into a reviewable content-safety policy: explicit categories, decision rules, allowed exceptions and the wording the classifier is prompted with. Use when a classifier needs a policy a person can audit."
+    type: skill
+    path: standards/nemotron-policy-generator.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/nemotron-policy-generator/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor model names, taxonomy format and inference prompts were replaced by policy-authoring rules that name no model."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: nv-generate-mr
+    description: "Generate synthetic sample data for a pipeline or model when real data cannot be used, and keep the synthetic set clearly separated from anything that looks like production data. Use when a pipeline needs fixtures."
+    type: skill
+    path: standards/nv-generate-mr.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/nv-generate-mr/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor tool, scripts and hardware preconditions were removed; the generation discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: rag-blueprint
+    description: "Operate a retrieval pipeline as a service: decide what to enable, deploy it, verify it and roll it back, with each change recorded. Use when a retrieval feature must be turned on, changed or removed."
+    type: skill
+    path: standards/rag-blueprint.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/rag-blueprint/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor blueprint's product names, deployment commands and hardware restrictions were removed; the operational discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: rag-eval
+    description: "Measure whether a retrieval pipeline returns the right material — with a fixed query set, expected sources and recorded metrics — instead of judging answers by reading a few examples. Use when retrieval quality is in question."
+    type: skill
+    path: standards/rag-eval.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/rag-eval/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor benchmark's scripts, service names and deployment steps were removed; the evaluation method is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: rag-perf
+    description: "Measure where time is spent in a retrieval pipeline and prove a latency claim with a recorded measurement. Use when retrieval is too slow or a speedup is being claimed."
+    type: skill
+    path: standards/rag-perf.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/rag-perf/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor benchmark's service configuration and hardware instructions were removed; the measurement discipline is stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: skill-card-generator
+    description: "Write a short governance card for an existing skill: what it does, what it may change, what it must not do and how it is verified. Use when a skill is being reviewed or handed to someone else."
+    type: skill
+    path: standards/skill-card-generator.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/skill-card-generator/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor generator's directory conventions, scripts and required inputs were removed; the card's contents are stated for any project."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []
+  - id: skillevaluator
+    description: "Run and read a skill benchmark honestly: what each command measures, how to read a verdict and an exit code, and when a result does not support a claim. Use when scoring a skill or gating one in CI."
+    type: skill
+    path: standards/skillevaluator.md
+    dependencies: []
+    version: 0.1.0
+    status: draft
+    portability: adaptable
+    origin:
+      repository: NVIDIA/skills
+      commit: 593f3338948442f15d74a23dd87b9367bdc0531d
+      path: skills/skillevaluator/SKILL.md
+      licence: Apache-2.0
+      adaptation: rewrite
+      changes: "Re-authored for Foundry's instruction-only model: the vendor product's command names, configuration format and CI wiring were removed; the interpretation rules are stated generically."
+    evidence:
+      status: rewritten-unverified
+      used_in: []
+      observations: []

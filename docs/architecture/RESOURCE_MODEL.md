@@ -29,6 +29,19 @@ A presentation template defines output structure, not permission or business log
 
 The canonical source catalog is registry/resources.yaml. It supports discovery and validation. A consuming project should not receive the entire registry by default. The coding agent selects resources explicitly requested, required by an agreed capability or approved by the owner.
 
+## Provenance and evidence
+
+Every registry entry states where it came from. Authored resources carry `origin: foundry` explicitly; nothing infers an upstream source from a filename, and a missing origin is a validation failure rather than a silent default.
+
+An adapted resource carries two separate records:
+
+- **Provenance** is static fact — upstream repository, pinned commit, upstream path, SPDX licence, adaptation kind (`port` or `rewrite`) and a one-line summary of what changed. A branch reference is not accepted in place of a commit, because it would silently change the meaning of the record the next time upstream moved.
+- **Evidence** is a claim about use — `ported-unverified` for a copied resource and `rewritten-unverified` for a re-authored one, until it has been applied to a real task, then `verified-in-use` with the project, task and observation recorded.
+
+Provenance never implies evidence. A complete provenance record says where a file came from, not that it works. An adapted resource therefore cannot be `stable` while its evidence is only `ported-unverified`: breadth is not maturity, and twenty imported standards without recorded use are twenty drafts.
+
+The adaptation method and its drop log are in [SOURCING_ADAPTATIONS.md](../SOURCING_ADAPTATIONS.md); reviewed-but-excluded material is in [SOURCING_EXCLUSIONS.md](../SOURCING_EXCLUSIONS.md); attribution obligations are satisfied in [NOTICE.md](../../NOTICE.md). Provenance and evidence are recording concerns only — they add no runtime, installer or dependency.
+
 ## Installation and ownership
 
 The consuming coding agent inspects the project, proposes a minimal selection and applies approved changes using native host capabilities. The project manifest records source revision, selected resources, paths and ownership hashes. Existing instructions and unlisted files remain user-owned.

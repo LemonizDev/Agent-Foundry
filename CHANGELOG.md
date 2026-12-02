@@ -2,7 +2,17 @@
 
 ## Unreleased
 
+### Added
+- Twenty-nine language standards ported from `affaan-m/ECC` at `4adeee6` — the complete language layer: Python, TypeScript, Go, Rust, Java, Kotlin, Swift, C++, .NET, Dart/Flutter, Perl, Android, Compose Multiplatform, F#, Flutter code review, Kotlin Exposed, Kotlin Ktor, Perl security and Swift protocol DI — each with a provenance record, an evidence record and a recorded drop log.
+- Provenance and evidence as registry concerns: `origin` (repository, pinned commit, upstream path, SPDX licence, adaptation kind, change summary) and `evidence` (`ported-unverified` versus `verified-in-use`), enforced by `scripts/validate-repository.js`. The 100 previously authored entries now carry an explicit `origin: foundry`.
+- `docs/SOURCING_ADAPTATIONS.md` with the adaptation recipe, the drop log format and the first batch's drop log.
+- `docs/SOURCING_EXCLUSIONS.md` recording all 658 excluded skills with the reason each was excluded.
+- `NOTICE.md` third-party attribution for the adapted ECC material.
+
 ### Changed
+- Every remaining inventory port adapted: 93 resources — 44 framework standard packs, 25 engineering-process skills and 24 general engineering standards — each with provenance, an evidence record and a drop log row.
+- Fifty-six rewrites authored from the inventory's rewrite bucket — 42 from ECC and 14 from NVIDIA — re-authored for Foundry's instruction-only model, with no runtime, hook, MCP server or subagent assumption carried over. Evidence state `rewritten-unverified` added.
+- Registry grows from 100 to 278 resources; adapted resources stay `draft` until their evidence is `verified-in-use`.
 - Refined the README into a project-first guide with an intentional navigator, project explanation and architecture before onboarding.
 - Rebuilt the feature explorer from all 78 registered resources, with a Mermaid hierarchy map, command-specific topic panels and compact linked entries for other resource kinds.
 - Fixed README template placeholders and Markdown escaping issues found by repository lint.

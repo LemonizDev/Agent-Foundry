@@ -33,6 +33,10 @@ aliases:
 
 Resolve an eligible closed Brainflow session and execute its implementation handoff using the generated `prompt.md` and supporting artefacts.
 
+## Say what you are doing before you do it
+
+The owner must never have to guess whether this command is planning or executing. Your first message after resolving the session states the phase explicitly and in plain words — for example "I'm implementing `prompt.md` now: importing the resource files into the product, not writing a plan", followed by the scope (how many items, which kind) and what will be left. Repeat the phase label at each handoff ("now porting item 3 of 20"). A summary that describes the work only in terms of decisions, documents or roadmap items is a presentation defect: say what was written to which product path, and distinguish product content from project bookkeeping and from process paperwork.
+
 **Separate lifecycle:** Implementation status is tracked independently from brainstorming status. A session can be CLOSED while its implementation is IN_PROGRESS.
 
 ---
@@ -278,5 +282,6 @@ When implementation complete per `prompt.md` §18 (Definition of Done):
 ## Presentation
 
 Follow `standards/response-presentation.md` and `standards/conversational-interaction.md`.
+Open with the phase statement required above, then report what was actually written to the product — file paths and counts, not intentions.
 Use `implementation-plan` template for planning output.
 Use ASCII frames for handoff summary, progress snapshots, completion report.

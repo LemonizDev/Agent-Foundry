@@ -1982,3 +1982,5 @@ See the [security policy](SECURITY.md) and [host capability boundaries](integrat
 
 Agent Foundry is distributed under the [MIT License](LICENSE).
 
+Third-party material adapted into this repository is attributed in [NOTICE.md](NOTICE.md). The adaptation method, the drop log for each adapted resource and the evidence gate are documented in [docs/SOURCING_ADAPTATIONS.md](docs/SOURCING_ADAPTATIONS.md); material reviewed and excluded is recorded in [docs/SOURCING_EXCLUSIONS.md](docs/SOURCING_EXCLUSIONS.md).
+
