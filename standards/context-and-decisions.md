@@ -25,6 +25,10 @@ Keep the project's domain language and its decisions written down where the work
 
 Each domain term has one definition in the project context, and other files point to it. A term defined in three places has three meanings.
 
+### Challenge contradictions and split overloaded terms
+
+When two sources disagree, or one term carries two meanings, the conflict is recorded and the term is split rather than averaged. A glossary that smooths over a contradiction loses the distinction it was meant to preserve.
+
 ### Record the decision with its reason
 
 Each decision records what was chosen, what was rejected and why. A decision recorded without its alternatives is re-litigated immediately.

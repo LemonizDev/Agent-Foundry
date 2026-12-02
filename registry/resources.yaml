@@ -3446,7 +3446,7 @@ resources:
       path: skills/context-and-decisions/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor ADR tooling and scheduling conventions were removed; the record discipline is stated generically."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor ADR tooling and scheduling conventions were removed; the record discipline is stated generically, with contradiction challenge and term splitting restored."
     evidence:
       status: rewritten-unverified
       used_in: []
