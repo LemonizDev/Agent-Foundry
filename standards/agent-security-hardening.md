@@ -31,7 +31,7 @@ Reading, proposing and performing are separate capabilities, and only performing
 
 ### Validate anything that becomes a path, URL or identifier
 
-Identifiers that become filenames, keys or arguments are allowlisted, and resolved paths are proven to stay inside the workspace. URLs are parsed, restricted to required schemes, refused when they carry embedded credentials, and refused when they point at private addresses. A value that is checked only because it looks safe is not validated.
+Identifiers that become filenames, keys or arguments are allowlisted, and resolved paths are proven to stay inside the workspace. URLs are parsed, restricted to required schemes, refused when they carry embedded credentials, and refused when they point at private addresses. A value that is checked only because it looks safe is not validated. When identity, destination, ownership or containment cannot be proven, the action is refused rather than retried or approximated.
 
 ### Bound what the agent reads back
 
@@ -47,7 +47,7 @@ Writes outside the workspace, credential use, spending, publishing and deletion 
 
 ### Bound the blast radius
 
-Every capability states what it can reach when misused, and the smallest scope is chosen. A compromise that can reach a whole account is not hardened by a prompt.
+Every capability states what it can reach when misused, and the smallest scope is chosen. Bounds come from the requirement or from verified deployment configuration; an unspecified bound is a required decision, not a guess. A compromise that can reach a whole account is not hardened by a prompt.
 
 ### Ask for the evidence, not the checklist
 

@@ -3275,7 +3275,7 @@ resources:
       path: skills/agent-security-hardening/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor runtime, tool-gateway and memory-service assumptions were removed; trust boundaries, validation, containment, bounded output and the evidence gate are stated as instructions without vendor code."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor runtime, tool-gateway and memory-service assumptions were removed; trust boundaries, validation, containment, bounded output, fail-closed refusal and hard bounds are stated as instructions without vendor code."
     evidence:
       status: rewritten-unverified
       used_in: []
