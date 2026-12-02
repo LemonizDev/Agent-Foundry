@@ -37,6 +37,10 @@ Business logic calls an interface, not a model library. A model called directly 
 
 A trivial baseline is deployed first and its result recorded. An improvement that is not compared with a baseline has no evidence.
 
+### Check whether a simple rule solves it first
+
+Before building a model, state the heuristic that would solve the problem and why it is insufficient. A model built where a rule would do is a cost with no benefit.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/ml-adoption-playbook/SKILL.md`

@@ -36,6 +36,10 @@ Measure recall of the candidates, precision of the filter and quality of the ord
 
 Notification and write actions happen after selection and are approved. A pipeline that acts while it ranks cannot be re-run safely.
 
+### Filter in order of cost
+
+Cheap, universal filters run before expensive, personalised ones. Scoring candidates that will be dropped wastes the most expensive stage.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/recsys-pipeline-architect/SKILL.md`

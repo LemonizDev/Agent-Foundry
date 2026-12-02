@@ -37,6 +37,10 @@ Record what could break, what is assumed and what is unknown. An unknown treated
 
 A clear, small change is implemented directly. Applying a process to every edit makes the process the work.
 
+### Do not infer business constraints from code
+
+Business rules, compliance, pricing and target users are stated by the owner or a product artefact, never read out of the repository. A constraint guessed from code is an assumption recorded as a fact.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/intent-driven-development/SKILL.md`

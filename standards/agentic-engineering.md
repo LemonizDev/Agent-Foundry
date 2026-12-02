@@ -37,6 +37,10 @@ Choose the cheapest capable worker for each step and record the choice. Routing 
 
 Review reads the change and its evidence, not the agent's description of what it did. An agent's summary is a claim, not review.
 
+### Measure with evals and regression checks
+
+Define capability and regression evals before the work and re-run them after. A change that passes review but breaks an eval is not done.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/agentic-engineering/SKILL.md`

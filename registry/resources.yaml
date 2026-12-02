@@ -3294,7 +3294,7 @@ resources:
       path: skills/agent-self-evaluation/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor code examples and supporting files were removed; the scorecard is stated for any deliverable."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor code examples and supporting files were removed; the scorecard is stated for any deliverable, with the conciseness axis restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3313,7 +3313,7 @@ resources:
       path: skills/agentic-engineering/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor evaluation harness, model routing tables and tool integration were removed; the discipline is stated for any host."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor evaluation harness, model routing tables and tool integration were removed; the discipline is stated for any host, with the eval-measurement rule restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3484,7 +3484,7 @@ resources:
       path: skills/cost-aware-llm-pipeline/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor pricing table and API wiring were removed; the routing rules are stated without a provider."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor pricing table and API wiring were removed; the routing rules are stated without a provider, with the transient-retry rule restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3636,7 +3636,7 @@ resources:
       path: skills/intent-driven-development/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor command invocation, revision log and templates were removed; the discipline is stated as instruction-only steps."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor command invocation, revision log and templates were removed; the discipline is stated as instruction-only steps, with the no-inference-from-code rule restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3712,7 +3712,7 @@ resources:
       path: skills/ml-adoption-playbook/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor MLOps tooling and phase-specific scripts were removed; the adoption method is stated generically."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor MLOps tooling and phase-specific scripts were removed; the adoption method is stated generically, with the simple-rule check restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3769,7 +3769,7 @@ resources:
       path: skills/recsys-pipeline-architect/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor algorithm references and source code links were removed; the design method is stated generically."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor algorithm references and source code links were removed; the design method is stated generically, with the filter-cost-order rule restored."
     evidence:
       status: rewritten-unverified
       used_in: []
@@ -3807,7 +3807,7 @@ resources:
       path: skills/rules-distill/SKILL.md
       licence: MIT
       adaptation: rewrite
-      changes: "Re-authored for Foundry's instruction-only model: the vendor scanning script and output format were removed; the method is stated as a review procedure."
+      changes: "Re-authored for Foundry's instruction-only model: the vendor scanning script and output format were removed; the method is stated as a review procedure, with the approval-before-change rule restored."
     evidence:
       status: rewritten-unverified
       used_in: []

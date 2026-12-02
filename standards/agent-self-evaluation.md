@@ -22,7 +22,7 @@ Rate a finished piece of work on stated axes with evidence for each score, so a 
 
 ### Score axes, not an impression
 
-Rate accuracy, completeness, clarity and actionability separately, each out of five. A single overall score cannot say what to improve.
+Rate accuracy, completeness, clarity, actionability and conciseness separately, each out of five. A single overall score cannot say what to improve.
 
 ### Attach evidence to every score
 

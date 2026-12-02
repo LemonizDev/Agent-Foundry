@@ -36,6 +36,10 @@ For each candidate, record whether it was appended, revised, created or excluded
 
 Distilling adds a rule and points the resources at it; it does not silently delete their context. A resource that loses its example becomes unreadable.
 
+### Require approval before changing rules
+
+A distilled rule is proposed, not applied, until the owner approves it. A rule that appears in the collection without review is not a rule, it is a guess.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/rules-distill/SKILL.md`

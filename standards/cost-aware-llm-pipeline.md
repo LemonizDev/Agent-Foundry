@@ -37,6 +37,10 @@ Record the spend per task and compare it with a stated limit. A budget that is o
 
 A cheaper route is accepted only when the result passes the same check. Lowering the check to lower the cost is a different change.
 
+### Retry only on transient failures
+
+Retry network, rate-limit and server errors with backoff; fail immediately on authentication or validation errors. Retrying a permanent failure spends budget on a request that cannot succeed.
+
 ## Provenance
 
 - Upstream concept: `affaan-m/ECC` at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, `skills/cost-aware-llm-pipeline/SKILL.md`
