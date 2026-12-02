@@ -86,4 +86,50 @@ function visit(id, chain = []) {
   visited.add(id);
 }
 for (const id of byId.keys()) visit(id);
-console.log("Repository validation passed: " + byId.size + " resources (" + adapted + " adapted), unique IDs, safe existing paths, valid dependencies, no dependency cycles, and complete provenance and evidence records.");
+// Unregistered-file check (RW-4): every resource file on disk in the six
+// resource categories must have a registry entry. A missing category directory
+// contributes no files (vacuously passes); any file matching a category's
+// resource pattern that is absent from the registry is an error.
+const RESOURCE_CATEGORIES = [
+  { dir: "skills", isResource: (rel) => /\/SKILL\.md$/.test(rel) },
+  { dir: "commands", isResource: (rel) => rel.endsWith(".md") },
+  { dir: "templates", isResource: (rel) => !rel.endsWith("README.md") },
+  { dir: "standards", isResource: (rel) => rel.endsWith(".md") },
+  { dir: "workflows", isResource: (rel) => rel.endsWith(".md") },
+  { dir: "profiles", isResource: (rel) => rel.endsWith(".md") && !rel.endsWith("README.md") },
+];
+
+async function walkResourceFiles(dir) {
+  const out = [];
+  let entries;
+  try {
+    entries = await fs.readdir(dir, { withFileTypes: true });
+  } catch (error) {
+    if (error && error.code !== "ENOENT") throw error;
+    return out;
+  }
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory() && !entry.isSymbolicLink()) {
+      out.push(...await walkResourceFiles(full));
+    } else if (entry.isFile() && !entry.isSymbolicLink()) {
+      out.push(full);
+    }
+  }
+  return out;
+}
+
+const registeredPaths = new Set(registry.resources.map((r) => String(r.path).replace(/\\/g, "/")));
+for (const category of RESOURCE_CATEGORIES) {
+  const absDir = path.join(root, category.dir);
+  const files = await walkResourceFiles(absDir);
+  for (const full of files) {
+    const rel = path.relative(root, full).split(path.sep).join("/");
+    if (!category.isResource(rel)) continue;
+    if (!registeredPaths.has(rel)) {
+      throw new Error("Unregistered resource file: " + rel + " (category: " + category.dir + "). Add it to registry/resources.yaml or remove it.");
+    }
+  }
+}
+
+console.log("Repository validation passed: " + byId.size + " resources (" + adapted + " adapted), unique IDs, safe existing paths, valid dependencies, no dependency cycles, complete provenance and evidence records, and no unregistered resource files.");

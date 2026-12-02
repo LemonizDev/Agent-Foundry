@@ -21,6 +21,37 @@ test("resource registry has unique IDs and safe, existing resource paths", async
   }
 });
 
+test("every resource file on disk in the six categories is registered", async () => {
+  const ids = new Set(registry.resources.map(item => item.path.replaceAll("\\", "/")));
+  const categories = [
+    { dir: "skills", isResource: (rel) => /\/SKILL\.md$/.test(rel) },
+    { dir: "commands", isResource: (rel) => rel.endsWith(".md") },
+    { dir: "templates", isResource: (rel) => !rel.endsWith("README.md") },
+    { dir: "standards", isResource: (rel) => rel.endsWith(".md") },
+    { dir: "workflows", isResource: (rel) => rel.endsWith(".md") },
+    { dir: "profiles", isResource: (rel) => rel.endsWith(".md") && !rel.endsWith("README.md") },
+  ];
+  async function walk(dir) {
+    const out = [];
+    let entries;
+    try { entries = await fs.readdir(dir, { withFileTypes: true }); } catch (error) { if (error && error.code !== "ENOENT") throw error; return out; }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory() && !entry.isSymbolicLink()) out.push(...await walk(full));
+      else if (entry.isFile() && !entry.isSymbolicLink()) out.push(full);
+    }
+    return out;
+  }
+  for (const category of categories) {
+    const files = await walk(path.join(root, category.dir));
+    for (const full of files) {
+      const rel = path.relative(root, full).replaceAll("\\", "/");
+      if (!category.isResource(rel)) continue;
+      assert.ok(ids.has(rel), "unregistered resource file: " + rel);
+    }
+  }
+});
+
 test("resource dependencies exist and are acyclic", () => {
   const ids = new Set(registry.resources.map(item => item.id));
   const byId = new Map(registry.resources.map(item => [item.id, item]));

@@ -452,6 +452,14 @@ resources:
     status: draft
     portability: universal
     origin: foundry
+  - id: session-resource-curation
+    description: "Compatibility pointer: resource extraction folded into session-learning; do not install or invoke independently."
+    type: skill
+    path: skills/session-resource-curation/SKILL.md
+    version: 0.1.0
+    status: deprecated
+    portability: universal
+    origin: foundry
   - id: documentation-maintenance
     description: "Keeps project documentation accurate, navigable and free of competing sources of truth."
     type: skill
@@ -3277,9 +3285,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor runtime, tool-gateway and memory-service assumptions were removed; trust boundaries, validation, containment, bounded output, fail-closed refusal and hard bounds are stated as instructions without vendor code."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-4: unregistered-file check in validate-repository.js (feat/rw4-unregistered-file-check)"]
+      observations: ["Applied trust-boundary and validation rules to the new check: path normalization, containment (no escape), regular-file-only enumeration, fail-closed on unreadable dirs.", "Applied hard bounds: bounded output (first failure throws), no symlink traversal."]
   - id: agent-self-evaluation
     description: "Rate a finished piece of work on stated axes with evidence for each score, so a quality claim can be inspected. Use before handing over non-trivial work."
     type: skill
@@ -3828,9 +3836,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor mode implementation and integration wiring were removed; the three protections — named destructive operations, directory confinement and approval — are stated as instructions with an explicit enforcement note."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-4: unregistered-file check in validate-repository.js (feat/rw4-unregistered-file-check)"]
+      observations: ["Applied directory confinement: enumeration restricted to the six named resource categories, no traversal outside them.", "Applied bounded behavior: fail-fast on first unregistered file; unreadable directories skipped rather than crashing.", "Applied named destructive operations: explicit throw with file path and category."]
   - id: search-first
     description: "Search for an existing tool or library before writing a new one, then adopt, extend or build with the decision recorded. Use when starting a feature or adding a dependency."
     type: standard
@@ -3942,9 +3950,9 @@ resources:
       adaptation: rewrite
       changes: "Re-authored for Foundry's instruction-only model: the vendor command, hook and orchestration wiring was removed; the workflow is stated as steps any agent can follow, with the 80% coverage default stated."
     evidence:
-      status: rewritten-unverified
-      used_in: []
-      observations: []
+      status: verified-in-use
+      used_in: ["RW-4: unregistered-file check in validate-repository.js (feat/rw4-unregistered-file-check)"]
+      observations: ["Wrote a failing test first for the unregistered-file invariant, then implemented the check to green.", "Added a second test locking in the on-disk vs registered-set equality for the six categories.", "Refactored enumeration into a reusable walkResourceFiles helper."]
   - id: token-budget-advisor
     description: "Let the owner choose how deep an answer is — short, standard or thorough — and answer at that depth without losing the conclusion. Use when output length is the problem."
     type: standard
