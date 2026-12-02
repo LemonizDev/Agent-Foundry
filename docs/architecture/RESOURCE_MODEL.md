@@ -29,6 +29,16 @@ A presentation template defines output structure, not permission or business log
 
 The canonical source catalog is registry/resources.yaml. It supports discovery and validation. A consuming project should not receive the entire registry by default. The coding agent selects resources explicitly requested, required by an agreed capability or approved by the owner.
 
+### Repository-internal documents (non-installable)
+
+The following documents are repository-internal references. They are intentionally not registered as resources because they are not consumable context for a project: they describe this repository's own model, distribution and bootstrap process.
+
+- `docs/architecture/RESOURCE_MODEL.md`
+- `docs/architecture/DISTRIBUTION_AND_VERSIONING.md`
+- `bootstrap/INITIALIZE_PROJECT.md`
+
+They are read in place by maintainers and by the bootstrap flow; they are never copied into a consuming project.
+
 ## Provenance and evidence
 
 Every registry entry states where it came from. Authored resources carry `origin: foundry` explicitly; nothing infers an upstream source from a filename, and a missing origin is a validation failure rather than a silent default.
