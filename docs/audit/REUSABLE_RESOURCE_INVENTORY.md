@@ -1,3 +1,5 @@
+> **Historical snapshot (2026-11-20).** This document records the original source-first audit of Dhan AI Trader and Rave Engine. It is retained for traceability. CLI references and file paths in it reflect the pre-sourcing state of the repository; the current resource set lives in `registry/resources.yaml` and `standards/`. Do not treat commands, paths or counts here as current.
+
 # Reusable Resource Inventory — Source-First Audit
 
 **Audit date:** 2026-11-20  

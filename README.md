@@ -773,7 +773,7 @@ Durable context captured, files changed and unresolved questions.
 <details>
 <summary>When to choose /close</summary>
 
-Use `/close` for durable project context such as decisions, stable preferences and verified lessons. It should not create a new reusable resource.
+Deprecated alias for `/done`. `/close`, `/close session` and `/close chat` delegate to `/done`; there is no separate close workflow.
 
 </details>
 
@@ -1917,16 +1917,16 @@ The report should distinguish completed, in-progress, blocked and unverified wor
 <details>
 <summary><strong>Close a session or curate a reusable resource</strong></summary>
 
-Use **/close** when you want durable project context preserved: requirements, decisions, stable preferences, verified lessons and current state.
+**/done** is the unified session-ending operation. It captures durable project context (requirements, decisions, stable preferences, verified lessons, current state) and, when the conversation produced a genuinely reusable artefact (command, skill, workflow, standard, profile or template), classifies and routes it. If nothing meets the quality bar, it rejects the operation and writes nothing.
 
-Use **/done** only when the conversation produced a genuinely reusable artefact such as a command, skill, workflow, standard, profile or template. It classifies and routes the artefact. If nothing meets the quality bar, it must reject the operation and write nothing.
+`/close`, `/close session` and `/close chat` are deprecated aliases that delegate to `/done`.
 
 ```text
 /close
 /done
 ```
 
-Neither command is a transcript dump. The agent cannot close the chat UI unless the host exposes a tested session-control feature.
+`/done` is not a transcript dump. The agent cannot close the chat UI unless the host exposes a tested session-control feature.
 
 [Close Session](commands/close-session.md) · [Done](commands/done.md) · [Session Resource Curation](skills/session-resource-curation/SKILL.md)
 
