@@ -34,7 +34,7 @@ Structure changes happen with the suite passing, and the suite stays passing. Re
 
 ### Keep coverage at the stated level
 
-Unit, integration and end-to-end tests are separate and each keeps its stated coverage. A coverage figure that counts untested paths is not coverage.
+Unit, integration and end-to-end tests are separate and each keeps its stated coverage, with 80% or higher as the default target. A coverage figure that counts untested paths is not coverage.
 
 ## Provenance
 
